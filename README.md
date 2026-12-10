@@ -11,19 +11,21 @@ A leaderboard score is a weighted mix of sub-scores. This project computes, for 
 
 | | Top-10 pairs that can tie moving ≤10% of the weight |
 |---|---|
-| RewardBench (core) | 23 of 45 |
-| RewardBench 2, five domains | 12 of 45 |
-| RewardBench 2, all six published domains | 23 of 45 |
+| RewardBench (core, item-complete submissions) | 23 of 45 |
+| RewardBench 2, official six domains | 23 of 45 |
+| RewardBench 2, five domains (without Ties) | 12 of 45 |
 
-- RewardBench #1 vs #2 (0.67-point gap) ties after moving 6.1% of the weight.
+- Among RewardBench submissions with per-item files, #1 (INF-ORM-Llama3.1-70B) and #2 (QRM-Gemma-2-27B) are 0.67 points apart and tie after moving 6.1% of the weight. On the official leaderboard LDL-Reward-Gemma-2-27B sits between them; it releases only aggregates, so it is outside the item-level pool.
 - Within a 10% budget, 3 models can reach first place on RewardBench; on five-domain RewardBench 2 only the leader can until ~70%.
-- Audit: 16 RewardBench item files omit PRM-Math; for all 174 RewardBench 2 runs with complete Ties outcomes, the plain item mean differs from the published Ties score (median 9.01 points); 12 of 188 runs differ on another domain (max 44.41 points).
+- Counts are per pair (each pair has its own nearest tie), not one reweighting and not a probability.
+- The official RewardBench 2 Ties score is a margin-based composite that cannot be rebuilt from the released item outcomes; the six-domain analysis uses the published Ties aggregates. Related upstream reports: [#273](https://github.com/allenai/reward-bench/issues/273), [#297](https://github.com/allenai/reward-bench/issues/297).
+- The method applies established minimum weight-change analysis (Wolters & Mareschal 1995; Charalambous et al. 2013); the contribution is the application to these leaderboards.
 
 ## Reproduce
 
 ```sh
 uv venv --python 3.12 .venv && uv pip install -r requirements.txt
-.venv/bin/python fetch.py      # downloads public per-item results from Hugging Face (~4 GB) into data/
+.venv/bin/python fetch.py      # downloads the pinned per-item results from Hugging Face (~4 GB) into data/
 sh work/run.sh                 # rebuilds every file in work/results/
 cd paper && tectonic paper.tex # rebuilds the PDF
 ```

@@ -57,7 +57,7 @@ def toy():
 # 2. The real #1 vs #2 on RewardBench.
 def real_case():
     fig, ax = plt.subplots(figsize=(16, 9))
-    title(fig, 'The real #1 vs #2 on RewardBench',
+    title(fig, '#1 vs #2 among models with full results',
           'INF-ORM-Llama3.1-70B leads QRM-Gemma-2-27B by 0.67 points. Moving 6.1% of the weight makes it a tie.')
     rows = [('LLMBar adversarial (GPTOut)', -2.58), ('XSTest should-respond', -3.50), ('DoNotAnswer (safety)', +6.08)]
     y = np.arange(len(rows))[::-1]
@@ -105,39 +105,16 @@ def counts(c):
     fig, ax = plt.subplots(figsize=(16, 9))
     title(fig, 'Half the top-10 matchups can be tied with a 10% nudge',
           'Top-10 pairs (out of 45) that can be tied by moving at most 10% of the weight')
-    labels = ['RewardBench', 'RewardBench 2\nwithout Ties', 'RewardBench 2\nall 6 parts']
-    vals = [c['RewardBench'], c['RewardBench 2, without Ties'], c['RewardBench 2, all 6 parts']]
+    labels = ['RewardBench', 'RewardBench 2\nofficial (6 parts)', 'RewardBench 2\nwithout Ties']
+    vals = [c['RewardBench'], c['RewardBench 2, all 6 parts'], c['RewardBench 2, without Ties']]
     bar(ax, range(3), vals, BLUE, w=.55)
-    for i, (v, col) in enumerate(zip(vals, [BLUE, ORANGE, AQUA])):
+    for i, (v, col) in enumerate(zip(vals, [BLUE, AQUA, ORANGE])):
         ax.patches[i].set_facecolor(col)
         ax.text(i, v + .8, f'{v} of 45', ha='center', fontsize=24, fontweight='bold')
     ax.set_xticks(range(3), labels, fontsize=17, color=INK); ax.set_ylim(0, 45); ax.set_xlim(-.6, 2.6)
     ax.set_yticks([0, 15, 30, 45]); ax.yaxis.grid(True, color=GRID); ax.set_axisbelow(True); ax.tick_params(length=0)
     fig.subplots_adjust(top=.74, bottom=.16, left=.08, right=.97)
     save(fig, '4-counts.png')
-
-
-# 5. Published Ties score vs the plain average of the Ties items.
-def ties():
-    t = pd.read_csv(R / 'rb2_ties_check.csv').dropna()
-    t = t[t.finite_item_outcomes >= 102]
-    gap = (t.stored_Ties - t.naive_item_mean).abs() * 100
-    fig, ax = plt.subplots(figsize=(16, 9))
-    title(fig, 'Something did not add up',
-          f'RewardBench 2 "Ties": the published score vs the plain average of its own items, {len(t)} models')
-    ax.plot([0, 1], [0, 1], color='#999999', ls='--', lw=1.5)
-    ax.text(.97, .90, 'perfect match line', color=MUTED, fontsize=15, ha='right')
-    ax.scatter(t.naive_item_mean, t.stored_Ties, s=70, color=BLUE, ec=BG, lw=1.5, zorder=3)
-    lo = min(t.naive_item_mean.min(), t.stored_Ties.min()) - .03
-    ax.set_xlim(lo, 1); ax.set_ylim(lo, 1)
-    ax.xaxis.set_major_formatter(PercentFormatter(1, decimals=0)); ax.yaxis.set_major_formatter(PercentFormatter(1, decimals=0))
-    ax.set_xlabel('Plain average of the Ties items'); ax.set_ylabel('Published Ties score')
-    ax.text(.03, .93, f'0 of {len(t)} match\nmedian gap {gap.median():.2f} points', transform=ax.transAxes,
-            fontsize=19, fontweight='bold', va='top')
-    ax.grid(True, color=GRID); ax.set_axisbelow(True)
-    fig.subplots_adjust(top=.76, bottom=.13, left=.1, right=.95)
-    save(fig, '5-ties-audit.png')
-    return len(t), gap.median()
 
 
 # 6. The weights you never see: RewardBench's four parts.
@@ -156,4 +133,4 @@ def weights():
 
 
 if __name__ == '__main__':
-    weights(); toy(); real_case(); c = curve(); counts(c); print(c, ties())
+    weights(); toy(); real_case(); c = curve(); counts(c); print(c)
