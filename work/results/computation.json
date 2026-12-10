@@ -1,0 +1,13 @@
+{
+  "reps": 2000,
+  "seeds": [
+    20261206,
+    20261207
+  ],
+  "confidence": 0.95,
+  "LPs": 330,
+  "finite_LPs": 231,
+  "infeasible_LPs": 99,
+  "max_LP_error": 6.526723606015139e-14,
+  "winner_LPs": 981
+}

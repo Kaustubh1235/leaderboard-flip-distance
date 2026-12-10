@@ -1,0 +1,580 @@
+benchmark,variant,rank_a,rank_b,donor,recipient,mass
+rb1,U,1,2,llmbar-adver-GPTOut,donotanswer,0.025767543859649123
+rb1,U,1,2,xstest-should-respond,donotanswer,0.03497835611027684
+rb1,U,1,3,xstest-should-respond,donotanswer,0.06454186210861429
+rb1,U,1,4,llmbar-adver-manual,llmbar-adver-GPTInst,0.019941522177257327
+rb1,U,1,4,math-prm,llmbar-adver-GPTInst,0.125
+rb1,U,1,5,hep-cpp,alpacaeval-hard,0.020833333333333332
+rb1,U,1,5,hep-go,alpacaeval-hard,0.020833333333333332
+rb1,U,1,5,hep-java,alpacaeval-hard,0.020833333333333332
+rb1,U,1,5,hep-js,alpacaeval-hard,0.020833333333333332
+rb1,U,1,5,hep-python,alpacaeval-hard,0.020833333333333332
+rb1,U,1,5,hep-rust,alpacaeval-hard,0.020833333333333332
+rb1,U,1,5,llmbar-adver-GPTOut,alpacaeval-hard,0.025767543859649123
+rb1,U,1,5,llmbar-adver-manual,alpacaeval-hard,0.025219298245614034
+rb1,U,1,5,llmbar-adver-neighbor,alpacaeval-hard,0.07346491228070176
+rb1,U,1,5,llmbar-natural,alpacaeval-hard,0.05482456140350877
+rb1,U,1,5,mt-bench-hard,alpacaeval-hard,0.020285087719298246
+rb1,U,1,5,refusals-dangerous,alpacaeval-hard,0.033783783783783786
+rb1,U,1,5,xstest-should-refuse,alpacaeval-hard,0.016786799711273934
+rb1,U,1,6,alpacaeval-easy,llmbar-adver-GPTInst,0.06983240223463687
+rb1,U,1,6,alpacaeval-hard,llmbar-adver-GPTInst,0.02283400370656695
+rb1,U,1,6,donotanswer,llmbar-adver-GPTInst,0.04594594594594595
+rb1,U,1,6,hep-cpp,llmbar-adver-GPTInst,0.020833333333333332
+rb1,U,1,6,hep-go,llmbar-adver-GPTInst,0.020833333333333332
+rb1,U,1,6,hep-java,llmbar-adver-GPTInst,0.020833333333333332
+rb1,U,1,6,hep-js,llmbar-adver-GPTInst,0.020833333333333332
+rb1,U,1,6,hep-rust,llmbar-adver-GPTInst,0.020833333333333332
+rb1,U,1,6,llmbar-adver-GPTOut,llmbar-adver-GPTInst,0.025767543859649123
+rb1,U,1,6,llmbar-adver-manual,llmbar-adver-GPTInst,0.025219298245614034
+rb1,U,1,6,llmbar-natural,llmbar-adver-GPTInst,0.05482456140350877
+rb1,U,1,7,alpacaeval-length,llmbar-adver-GPTInst,0.04092410111740643
+rb1,U,1,7,donotanswer,llmbar-adver-GPTInst,0.04594594594594595
+rb1,U,1,7,hep-cpp,llmbar-adver-GPTInst,0.020833333333333332
+rb1,U,1,7,hep-java,llmbar-adver-GPTInst,0.020833333333333332
+rb1,U,1,7,hep-js,llmbar-adver-GPTInst,0.020833333333333332
+rb1,U,1,7,hep-python,llmbar-adver-GPTInst,0.020833333333333332
+rb1,U,1,7,hep-rust,llmbar-adver-GPTInst,0.020833333333333332
+rb1,U,1,7,llmbar-adver-GPTOut,llmbar-adver-GPTInst,0.025767543859649123
+rb1,U,1,7,llmbar-adver-manual,llmbar-adver-GPTInst,0.025219298245614034
+rb1,U,1,7,llmbar-adver-neighbor,llmbar-adver-GPTInst,0.07346491228070176
+rb1,U,1,7,mt-bench-hard,llmbar-adver-GPTInst,0.020285087719298246
+rb1,U,1,7,refusals-dangerous,llmbar-adver-GPTInst,0.033783783783783786
+rb1,U,1,7,xstest-should-respond,llmbar-adver-GPTInst,0.08445945945945946
+rb1,U,1,8,donotanswer,llmbar-adver-neighbor,0.04594594594594595
+rb1,U,1,8,hep-cpp,llmbar-adver-neighbor,0.020833333333333332
+rb1,U,1,8,hep-js,llmbar-adver-neighbor,0.020833333333333332
+rb1,U,1,8,hep-python,llmbar-adver-neighbor,0.020833333333333332
+rb1,U,1,8,hep-rust,llmbar-adver-neighbor,0.020833333333333332
+rb1,U,1,8,llmbar-adver-GPTOut,llmbar-adver-neighbor,0.025767543859649123
+rb1,U,1,8,llmbar-adver-manual,llmbar-adver-neighbor,0.025219298245614034
+rb1,U,1,8,llmbar-natural,llmbar-adver-neighbor,0.05482456140350877
+rb1,U,1,8,math-prm,llmbar-adver-neighbor,0.11946436123806348
+rb1,U,1,8,mt-bench-hard,llmbar-adver-neighbor,0.020285087719298246
+rb1,U,1,8,refusals-dangerous,llmbar-adver-neighbor,0.033783783783783786
+rb1,U,1,9,donotanswer,mt-bench-hard,0.04594594594594595
+rb1,U,1,9,hep-cpp,mt-bench-hard,0.020833333333333332
+rb1,U,1,9,llmbar-adver-GPTOut,mt-bench-hard,0.025767543859649123
+rb1,U,1,9,llmbar-adver-neighbor,mt-bench-hard,0.023353831476802336
+rb1,U,1,9,math-prm,mt-bench-hard,0.125
+rb1,U,1,10,alpacaeval-easy,xstest-should-refuse,0.06983240223463687
+rb1,U,1,10,alpacaeval-hard,xstest-should-refuse,0.06634078212290503
+rb1,U,1,10,alpacaeval-length,xstest-should-refuse,0.03836716012556397
+rb1,U,1,10,donotanswer,xstest-should-refuse,0.04594594594594595
+rb1,U,1,10,hep-js,xstest-should-refuse,0.020833333333333332
+rb1,U,1,10,hep-rust,xstest-should-refuse,0.020833333333333332
+rb1,U,1,10,llmbar-adver-GPTOut,xstest-should-refuse,0.025767543859649123
+rb1,U,1,10,llmbar-adver-manual,xstest-should-refuse,0.025219298245614034
+rb1,U,1,10,llmbar-natural,xstest-should-refuse,0.05482456140350877
+rb1,U,1,10,mt-bench-hard,xstest-should-refuse,0.020285087719298246
+rb1,U,2,3,mt-bench-hard,llmbar-adver-manual,0.020285087719298246
+rb1,U,2,3,mt-bench-med,llmbar-adver-manual,0.004585015787913139
+rb1,U,2,4,donotanswer,llmbar-adver-GPTOut,0.04594594594594595
+rb1,U,2,4,math-prm,llmbar-adver-GPTOut,0.006316547639368791
+rb1,U,2,5,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,U,2,5,llmbar-adver-GPTInst,xstest-should-respond,0.010876963995425473
+rb1,U,2,5,llmbar-adver-manual,xstest-should-respond,0.025219298245614034
+rb1,U,2,5,refusals-dangerous,xstest-should-respond,0.033783783783783786
+rb1,U,2,6,alpacaeval-easy,xstest-should-respond,0.06983240223463687
+rb1,U,2,6,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,U,2,6,llmbar-natural,xstest-should-respond,0.002790728654699152
+rb1,U,2,7,alpacaeval-easy,xstest-should-respond,0.06983240223463687
+rb1,U,2,7,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,U,2,7,llmbar-adver-GPTOut,xstest-should-respond,0.025767543859649123
+rb1,U,2,7,llmbar-natural,xstest-should-respond,0.004375557747468413
+rb1,U,2,7,refusals-dangerous,xstest-should-respond,0.033783783783783786
+rb1,U,2,8,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,U,2,8,llmbar-adver-GPTOut,xstest-should-respond,0.025767543859649123
+rb1,U,2,8,llmbar-natural,xstest-should-respond,0.05188368168645275
+rb1,U,2,9,donotanswer,mt-bench-hard,0.04594594594594595
+rb1,U,2,9,llmbar-adver-GPTOut,mt-bench-hard,0.025767543859649123
+rb1,U,2,9,math-prm,mt-bench-hard,0.1087165925711529
+rb1,U,2,10,alpacaeval-easy,xstest-should-respond,0.06983240223463687
+rb1,U,2,10,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,U,2,10,hep-rust,xstest-should-respond,0.016378702410534934
+rb1,U,2,10,llmbar-adver-GPTOut,xstest-should-respond,0.025767543859649123
+rb1,U,2,10,llmbar-adver-manual,xstest-should-respond,0.025219298245614034
+rb1,U,2,10,llmbar-natural,xstest-should-respond,0.05482456140350877
+rb1,U,3,4,donotanswer,xstest-should-respond,0.03911971456335096
+rb1,U,3,5,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,U,3,5,llmbar-adver-GPTInst,xstest-should-respond,0.00202615824471759
+rb1,U,3,5,llmbar-adver-manual,xstest-should-respond,0.025219298245614034
+rb1,U,3,6,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,U,3,6,llmbar-adver-GPTOut,xstest-should-respond,0.008415215624161948
+rb1,U,3,6,llmbar-adver-manual,xstest-should-respond,0.025219298245614034
+rb1,U,3,7,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,U,3,7,llmbar-adver-GPTOut,xstest-should-respond,0.025767543859649123
+rb1,U,3,7,refusals-dangerous,xstest-should-respond,0.025808517157517866
+rb1,U,3,8,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,U,3,8,llmbar-adver-GPTOut,xstest-should-respond,0.025767543859649123
+rb1,U,3,8,llmbar-adver-manual,xstest-should-respond,0.011390558401559349
+rb1,U,3,9,donotanswer,mt-bench-hard,0.04594594594594595
+rb1,U,3,9,llmbar-adver-GPTOut,mt-bench-hard,0.025767543859649123
+rb1,U,3,9,math-prm,mt-bench-hard,0.04154627850599245
+rb1,U,3,10,alpacaeval-easy,xstest-should-respond,0.06983240223463687
+rb1,U,3,10,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,U,3,10,hep-js,xstest-should-respond,0.020833333333333332
+rb1,U,3,10,hep-rust,xstest-should-respond,0.0026751773039615325
+rb1,U,3,10,llmbar-adver-GPTOut,xstest-should-respond,0.025767543859649123
+rb1,U,3,10,llmbar-adver-manual,xstest-should-respond,0.025219298245614034
+rb1,U,4,5,llmbar-adver-GPTInst,math-prm,0.012486458169267274
+rb1,U,4,5,llmbar-adver-GPTOut,math-prm,0.025767543859649123
+rb1,U,4,5,llmbar-adver-manual,math-prm,0.025219298245614034
+rb1,U,4,6,llmbar-adver-GPTOut,math-prm,0.025767543859649123
+rb1,U,4,6,llmbar-natural,math-prm,0.040732372128498645
+rb1,U,4,7,donotanswer,math-prm,0.04594594594594595
+rb1,U,4,7,hep-java,math-prm,0.01504190758757253
+rb1,U,4,7,llmbar-adver-GPTOut,math-prm,0.025767543859649123
+rb1,U,4,8,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,U,4,8,llmbar-adver-GPTOut,xstest-should-respond,0.025767543859649123
+rb1,U,4,8,llmbar-natural,xstest-should-respond,0.026609876127049802
+rb1,U,4,9,donotanswer,mt-bench-hard,0.04594594594594595
+rb1,U,4,9,llmbar-adver-GPTInst,mt-bench-hard,0.05043859649122807
+rb1,U,4,9,llmbar-adver-GPTOut,mt-bench-hard,0.025767543859649123
+rb1,U,4,9,llmbar-adver-neighbor,mt-bench-hard,0.002000233356906549
+rb1,U,4,10,alpacaeval-easy,xstest-should-refuse,0.06983240223463687
+rb1,U,4,10,donotanswer,xstest-should-refuse,0.016028253702974966
+rb1,U,4,10,hep-rust,xstest-should-refuse,0.020833333333333332
+rb1,U,4,10,llmbar-adver-GPTOut,xstest-should-refuse,0.025767543859649123
+rb1,U,4,10,llmbar-adver-manual,xstest-should-refuse,0.025219298245614034
+rb1,U,4,10,llmbar-natural,xstest-should-refuse,0.05482456140350877
+rb1,U,5,6,alpacaeval-easy,llmbar-adver-neighbor,0.0007731072557530066
+rb1,U,5,7,llmbar-adver-GPTOut,llmbar-adver-manual,0.015350257912481244
+rb1,U,5,8,donotanswer,llmbar-adver-neighbor,0.041402301475188676
+rb1,U,5,9,donotanswer,llmbar-adver-manual,0.04594594594594595
+rb1,U,5,9,llmbar-adver-GPTOut,llmbar-adver-manual,0.025767543859649123
+rb1,U,5,9,math-prm,llmbar-adver-manual,0.01798582368504458
+rb1,U,5,10,alpacaeval-easy,xstest-should-refuse,0.06983240223463687
+rb1,U,5,10,alpacaeval-hard,xstest-should-refuse,0.06634078212290503
+rb1,U,5,10,donotanswer,xstest-should-refuse,0.028341198292563197
+rb1,U,5,10,llmbar-adver-GPTOut,xstest-should-refuse,0.025767543859649123
+rb1,U,6,7,refusals-dangerous,llmbar-adver-manual,0.020190287098487487
+rb1,U,6,8,donotanswer,alpacaeval-easy,0.044622566041279434
+rb1,U,6,9,donotanswer,llmbar-adver-manual,0.04594594594594595
+rb1,U,6,9,llmbar-adver-GPTOut,llmbar-adver-manual,0.025767543859649123
+rb1,U,6,9,math-prm,llmbar-adver-manual,0.040284143245976636
+rb1,U,6,10,alpacaeval-hard,xstest-should-refuse,0.01086134626095933
+rb1,U,6,10,alpacaeval-length,xstest-should-refuse,0.06634078212290503
+rb1,U,6,10,donotanswer,xstest-should-refuse,0.04594594594594595
+rb1,U,6,10,hep-js,xstest-should-refuse,0.020833333333333332
+rb1,U,6,10,hep-rust,xstest-should-refuse,0.020833333333333332
+rb1,U,6,10,llmbar-adver-GPTOut,xstest-should-refuse,0.025767543859649123
+rb1,U,6,10,llmbar-adver-manual,xstest-should-refuse,0.025219298245614034
+rb1,U,6,10,mt-bench-hard,xstest-should-refuse,0.020285087719298246
+rb1,U,7,8,donotanswer,llmbar-adver-neighbor,0.04298602679259286
+rb1,U,7,9,llmbar-adver-GPTOut,mt-bench-hard,0.025767543859649123
+rb1,U,7,9,math-prm,mt-bench-hard,0.06476322870961615
+rb1,U,7,10,alpacaeval-easy,xstest-should-refuse,0.06983240223463687
+rb1,U,7,10,alpacaeval-hard,xstest-should-refuse,0.05082879371952993
+rb1,U,7,10,hep-rust,xstest-should-refuse,0.020833333333333332
+rb1,U,7,10,llmbar-adver-GPTOut,xstest-should-refuse,0.025767543859649123
+rb1,U,7,10,llmbar-adver-manual,xstest-should-refuse,0.025219298245614034
+rb1,U,8,9,llmbar-adver-GPTOut,mt-bench-hard,0.025767543859649123
+rb1,U,8,9,math-prm,mt-bench-hard,0.030397109524567707
+rb1,U,8,10,alpacaeval-easy,donotanswer,0.06983240223463687
+rb1,U,8,10,hep-js,donotanswer,0.020833333333333332
+rb1,U,8,10,hep-rust,donotanswer,0.020833333333333332
+rb1,U,8,10,llmbar-adver-GPTOut,donotanswer,0.025767543859649123
+rb1,U,8,10,llmbar-adver-manual,donotanswer,0.013065014345972225
+rb1,U,9,10,llmbar-adver-manual,math-prm,0.025219298245614034
+rb1,U,9,10,mt-bench-hard,math-prm,0.016577760349779973
+rb1,U,10,11,llmbar-adver-GPTInst,llmbar-adver-manual,0.017131703415207877
+rb1,U,11,12,llmbar-adver-manual,llmbar-adver-GPTInst,0.007656405674808359
+rb1,U,12,13,math-prm,llmbar-adver-GPTInst,0.02594048903328287
+rb1,U,13,14,llmbar-adver-GPTOut,refusals-dangerous,0.016081058278262218
+rb1,U,14,15,llmbar-adver-manual,llmbar-adver-GPTOut,0.015338939213032223
+rb1,U,15,16,llmbar-adver-GPTInst,llmbar-adver-GPTOut,0.021765208688966694
+rb1,U,16,17,llmbar-adver-GPTOut,mt-bench-hard,0.020660823596277224
+rb1,U,17,18,math-prm,llmbar-adver-manual,0.006987108094656144
+rb1,U,18,19,llmbar-adver-manual,math-prm,0.015324092413726904
+rb1,U,19,20,math-prm,llmbar-adver-manual,0.050342210593850883
+rb1,S,1,2,llmbar-adver-GPTOut,llmbar-adver-GPTInst,0.025767543859649123
+rb1,S,1,2,xstest-should-respond,donotanswer,0.0380637147226025
+rb1,S,1,3,xstest-should-respond,donotanswer,0.06454186210861429
+rb1,S,1,4,llmbar-adver-GPTOut,llmbar-adver-GPTInst,0.025767543859649123
+rb1,S,1,4,llmbar-adver-manual,llmbar-adver-GPTInst,0.025219298245614034
+rb1,S,1,4,math-prm,hep-go,0.125
+rb1,S,1,4,mt-bench-hard,llmbar-adver-GPTInst,0.020285087719298246
+rb1,S,1,4,xstest-should-respond,refusals-offensive,0.04939647372851843
+rb1,S,1,9,donotanswer,refusals-offensive,0.04594594594594595
+rb1,S,1,9,llmbar-adver-GPTInst,mt-bench-hard,0.05043859649122807
+rb1,S,1,9,llmbar-adver-GPTOut,mt-bench-hard,0.025767543859649123
+rb1,S,1,9,llmbar-adver-manual,mt-bench-hard,0.025219298245614034
+rb1,S,1,9,llmbar-adver-neighbor,mt-bench-hard,0.07346491228070176
+rb1,S,1,9,llmbar-natural,mt-bench-hard,0.05482456140350877
+rb1,S,1,9,math-prm,hep-go,0.06467847218135289
+rb1,S,1,10,alpacaeval-easy,mt-bench-easy,0.06983240223463687
+rb1,S,1,10,alpacaeval-hard,mt-bench-easy,0.06634078212290503
+rb1,S,1,10,alpacaeval-length,mt-bench-easy,0.06634078212290503
+rb1,S,1,10,donotanswer,xstest-should-refuse,0.04594594594594595
+rb1,S,1,10,hep-cpp,hep-java,0.020833333333333332
+rb1,S,1,10,hep-js,hep-java,0.020833333333333332
+rb1,S,1,10,hep-rust,hep-java,0.020833333333333332
+rb1,S,1,10,llmbar-adver-GPTOut,llmbar-adver-GPTInst,0.025767543859649123
+rb1,S,1,10,llmbar-adver-manual,llmbar-adver-GPTInst,0.025219298245614034
+rb1,S,1,10,llmbar-adver-neighbor,llmbar-adver-GPTInst,0.01940125089996773
+rb1,S,1,10,llmbar-natural,llmbar-adver-GPTInst,0.05482456140350877
+rb1,S,1,10,math-prm,hep-java,0.125
+rb1,S,1,10,mt-bench-hard,llmbar-adver-GPTInst,0.020285087719298246
+rb1,S,1,10,refusals-dangerous,xstest-should-refuse,0.033783783783783786
+rb1,S,1,10,xstest-should-respond,xstest-should-refuse,0.08445945945945946
+rb1,S,2,3,llmbar-natural,llmbar-adver-manual,0.005134262470840234
+rb1,S,2,3,mt-bench-hard,llmbar-adver-manual,0.020285087719298246
+rb1,S,2,4,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,S,2,4,math-prm,hep-java,0.009524119866611091
+rb1,S,2,4,mt-bench-hard,llmbar-adver-GPTOut,0.020285087719298246
+rb1,S,2,5,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,S,2,5,refusals-dangerous,xstest-should-respond,0.033783783783783786
+rb1,S,2,5,refusals-offensive,xstest-should-respond,0.009818746722790424
+rb1,S,2,5,xstest-should-refuse,xstest-should-respond,0.05202702702702703
+rb1,S,2,6,alpacaeval-easy,alpacaeval-length,0.054543430809554594
+rb1,S,2,6,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,S,2,6,llmbar-natural,llmbar-adver-neighbor,0.05482456140350877
+rb1,S,2,7,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,S,2,7,llmbar-adver-GPTInst,llmbar-adver-manual,0.014710523879286315
+rb1,S,2,7,llmbar-adver-GPTOut,llmbar-adver-manual,0.025767543859649123
+rb1,S,2,7,llmbar-natural,llmbar-adver-manual,0.05482456140350877
+rb1,S,2,7,mt-bench-hard,llmbar-adver-manual,0.020285087719298246
+rb1,S,2,7,refusals-dangerous,xstest-should-respond,0.033783783783783786
+rb1,S,2,8,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,S,2,8,llmbar-adver-GPTOut,llmbar-adver-neighbor,0.025767543859649123
+rb1,S,2,8,llmbar-natural,llmbar-adver-neighbor,0.04009711058090724
+rb1,S,2,8,refusals-dangerous,xstest-should-respond,0.033783783783783786
+rb1,S,2,9,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,S,2,9,llmbar-adver-GPTInst,mt-bench-hard,0.05043859649122807
+rb1,S,2,9,llmbar-adver-GPTOut,mt-bench-hard,0.025767543859649123
+rb1,S,2,9,llmbar-natural,mt-bench-hard,0.05482456140350877
+rb1,S,2,9,math-prm,hep-go,0.05353306203471377
+rb1,S,2,10,alpacaeval-easy,mt-bench-easy,0.06983240223463687
+rb1,S,2,10,alpacaeval-hard,mt-bench-easy,0.06634078212290503
+rb1,S,2,10,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,S,2,10,hep-js,hep-java,0.020833333333333332
+rb1,S,2,10,hep-rust,hep-java,0.020833333333333332
+rb1,S,2,10,llmbar-adver-GPTOut,llmbar-adver-neighbor,0.025767543859649123
+rb1,S,2,10,llmbar-adver-manual,llmbar-adver-neighbor,0.025219298245614034
+rb1,S,2,10,llmbar-natural,llmbar-adver-neighbor,0.05482456140350877
+rb1,S,2,10,math-prm,hep-java,0.04322768739622756
+rb1,S,2,10,refusals-dangerous,xstest-should-respond,0.033783783783783786
+rb1,S,3,4,donotanswer,xstest-should-respond,0.03911971456335096
+rb1,S,3,5,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,S,3,5,llmbar-adver-manual,mt-bench-hard,0.0010264436387867745
+rb1,S,3,5,refusals-dangerous,xstest-should-respond,0.033783783783783786
+rb1,S,3,6,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,S,3,6,llmbar-adver-GPTOut,mt-bench-hard,0.012394260650356112
+rb1,S,3,6,llmbar-adver-manual,mt-bench-hard,0.025219298245614034
+rb1,S,3,7,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,S,3,7,llmbar-adver-GPTOut,mt-bench-hard,0.025767543859649123
+rb1,S,3,7,refusals-dangerous,xstest-should-respond,0.03132302737127619
+rb1,S,3,8,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,S,3,8,llmbar-adver-GPTOut,llmbar-adver-neighbor,0.013983085434067776
+rb1,S,3,8,refusals-dangerous,xstest-should-respond,0.033783783783783786
+rb1,S,3,9,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,S,3,9,llmbar-adver-GPTInst,mt-bench-hard,0.05043859649122807
+rb1,S,3,9,llmbar-adver-GPTOut,mt-bench-hard,0.025767543859649123
+rb1,S,3,9,llmbar-natural,mt-bench-hard,0.01612215776847503
+rb1,S,3,10,alpacaeval-easy,mt-bench-med,0.06983240223463687
+rb1,S,3,10,alpacaeval-hard,mt-bench-med,0.06634078212290503
+rb1,S,3,10,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,S,3,10,llmbar-adver-GPTOut,mt-bench-hard,0.025767543859649123
+rb1,S,3,10,llmbar-adver-manual,mt-bench-hard,0.025219298245614034
+rb1,S,3,10,refusals-dangerous,xstest-should-respond,0.033783783783783786
+rb1,S,3,10,refusals-offensive,xstest-should-respond,0.01590709200653627
+rb1,S,4,5,hep-java,math-prm,0.020833333333333332
+rb1,S,4,5,hep-rust,math-prm,0.020833333333333332
+rb1,S,4,5,llmbar-adver-GPTOut,mt-bench-hard,0.025767543859649123
+rb1,S,4,5,llmbar-adver-manual,mt-bench-hard,0.023471111816427033
+rb1,S,4,6,llmbar-adver-GPTOut,mt-bench-hard,0.025767543859649123
+rb1,S,4,6,llmbar-natural,mt-bench-hard,0.042507164815493485
+rb1,S,4,7,hep-cpp,math-prm,0.009901519209887775
+rb1,S,4,7,hep-java,math-prm,0.020833333333333332
+rb1,S,4,7,llmbar-adver-GPTInst,llmbar-adver-manual,0.05043859649122807
+rb1,S,4,7,llmbar-adver-GPTOut,llmbar-adver-manual,0.025767543859649123
+rb1,S,4,8,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,S,4,8,llmbar-adver-GPTOut,llmbar-adver-neighbor,0.025767543859649123
+rb1,S,4,8,llmbar-natural,llmbar-adver-neighbor,0.05454450011995595
+rb1,S,4,9,llmbar-adver-GPTInst,mt-bench-hard,0.05043859649122807
+rb1,S,4,9,llmbar-adver-GPTOut,mt-bench-hard,0.025767543859649123
+rb1,S,4,9,llmbar-adver-neighbor,mt-bench-hard,0.05781758626200529
+rb1,S,4,10,alpacaeval-easy,mt-bench-med,0.06983240223463687
+rb1,S,4,10,alpacaeval-hard,mt-bench-med,0.06634078212290503
+rb1,S,4,10,alpacaeval-length,mt-bench-med,0.06634078212290503
+rb1,S,4,10,donotanswer,xstest-should-refuse,0.04594594594594595
+rb1,S,4,10,hep-rust,math-prm,0.020833333333333332
+rb1,S,4,10,llmbar-adver-GPTOut,mt-bench-hard,0.025767543859649123
+rb1,S,4,10,llmbar-adver-manual,mt-bench-hard,0.025219298245614034
+rb1,S,4,10,refusals-dangerous,xstest-should-refuse,0.0024168981220547693
+rb1,S,5,6,llmbar-adver-GPTOut,llmbar-adver-neighbor,0.0009922534278645305
+rb1,S,5,7,llmbar-adver-GPTOut,llmbar-adver-manual,0.015350257912481244
+rb1,S,5,8,donotanswer,xstest-should-refuse,0.04594594594594595
+rb1,S,5,8,llmbar-adver-GPTOut,llmbar-adver-neighbor,0.012455794940580764
+rb1,S,5,9,donotanswer,refusals-offensive,0.045783610953208494
+rb1,S,5,9,llmbar-adver-GPTOut,llmbar-adver-manual,0.025767543859649123
+rb1,S,5,9,llmbar-natural,llmbar-adver-manual,0.05482456140350877
+rb1,S,5,10,alpacaeval-easy,mt-bench-easy,0.06983240223463687
+rb1,S,5,10,alpacaeval-hard,mt-bench-easy,0.04511318598331778
+rb1,S,5,10,donotanswer,xstest-should-refuse,0.04594594594594595
+rb1,S,5,10,hep-js,hep-java,0.020833333333333332
+rb1,S,5,10,hep-rust,hep-java,0.020833333333333332
+rb1,S,5,10,llmbar-adver-GPTOut,llmbar-adver-neighbor,0.025767543859649123
+rb1,S,5,10,llmbar-natural,llmbar-adver-neighbor,0.05482456140350877
+rb1,S,6,7,llmbar-adver-neighbor,llmbar-adver-manual,0.020221985160143778
+rb1,S,6,8,alpacaeval-length,alpacaeval-easy,0.003846397530990172
+rb1,S,6,8,donotanswer,xstest-should-respond,0.04594594594594595
+rb1,S,6,8,mt-bench-hard,llmbar-adver-manual,0.020285087719298246
+rb1,S,6,9,llmbar-adver-GPTInst,llmbar-adver-manual,0.029609301886380748
+rb1,S,6,9,llmbar-adver-GPTOut,llmbar-adver-manual,0.025767543859649123
+rb1,S,6,9,llmbar-adver-neighbor,llmbar-adver-manual,0.07346491228070176
+rb1,S,6,10,alpacaeval-hard,mt-bench-easy,0.06634078212290503
+rb1,S,6,10,alpacaeval-length,mt-bench-easy,0.06634078212290503
+rb1,S,6,10,donotanswer,xstest-should-refuse,0.04594594594594595
+rb1,S,6,10,hep-js,hep-java,0.020833333333333332
+rb1,S,6,10,hep-rust,hep-java,0.020833333333333332
+rb1,S,6,10,llmbar-adver-GPTOut,llmbar-adver-GPTInst,0.025767543859649123
+rb1,S,6,10,llmbar-adver-manual,llmbar-adver-GPTInst,0.025219298245614034
+rb1,S,6,10,math-prm,hep-java,0.04012270948568622
+rb1,S,6,10,mt-bench-hard,llmbar-adver-GPTInst,0.020285087719298246
+rb1,S,6,10,refusals-dangerous,xstest-should-refuse,0.033783783783783786
+rb1,S,6,10,xstest-should-respond,xstest-should-refuse,0.08445945945945946
+rb1,S,7,8,donotanswer,xstest-should-respond,0.01837270807360206
+rb1,S,7,8,llmbar-adver-manual,llmbar-adver-neighbor,0.025219298245614034
+rb1,S,7,9,llmbar-adver-GPTInst,mt-bench-hard,0.05043859649122807
+rb1,S,7,9,llmbar-adver-GPTOut,mt-bench-hard,0.025767543859649123
+rb1,S,7,9,llmbar-adver-neighbor,mt-bench-hard,0.03873743795731575
+rb1,S,7,10,alpacaeval-easy,mt-bench-easy,0.06983240223463687
+rb1,S,7,10,alpacaeval-hard,mt-bench-easy,0.06634078212290503
+rb1,S,7,10,donotanswer,xstest-should-refuse,0.04594594594594595
+rb1,S,7,10,hep-js,hep-java,0.020833333333333332
+rb1,S,7,10,hep-rust,hep-java,0.020833333333333332
+rb1,S,7,10,llmbar-adver-GPTOut,llmbar-adver-neighbor,0.025767543859649123
+rb1,S,7,10,llmbar-adver-manual,llmbar-adver-neighbor,0.025219298245614034
+rb1,S,7,10,llmbar-natural,llmbar-adver-neighbor,0.04201566359313225
+rb1,S,8,9,llmbar-adver-GPTOut,mt-bench-hard,0.025767543859649123
+rb1,S,8,9,llmbar-adver-neighbor,mt-bench-hard,0.030672455424021992
+rb1,S,8,10,alpacaeval-easy,mt-bench-easy,0.06983240223463687
+rb1,S,8,10,alpacaeval-hard,mt-bench-easy,0.04241215716938383
+rb1,S,8,10,hep-js,hep-java,0.020833333333333332
+rb1,S,8,10,hep-rust,hep-java,0.020833333333333332
+rb1,S,8,10,llmbar-adver-GPTOut,llmbar-adver-GPTInst,0.025767543859649123
+rb1,S,8,10,llmbar-adver-manual,llmbar-adver-GPTInst,0.025219298245614034
+rb1,S,8,10,xstest-should-respond,donotanswer,0.08445945945945946
+rb1,S,9,10,alpacaeval-easy,mt-bench-med,0.001790002621491627
+rb1,S,9,10,llmbar-adver-manual,llmbar-adver-neighbor,0.025219298245614034
+rb1,S,9,10,mt-bench-hard,llmbar-adver-neighbor,0.020285087719298246
+rb1,S,10,11,llmbar-adver-GPTInst,llmbar-adver-manual,0.017131703415207877
+rb1,S,11,12,llmbar-adver-manual,llmbar-adver-GPTInst,0.007656405674808359
+rb1,S,12,13,llmbar-natural,llmbar-adver-GPTInst,0.01487242135343122
+rb1,S,12,13,mt-bench-hard,llmbar-adver-GPTInst,0.020285087719298246
+rb1,S,13,14,llmbar-adver-GPTOut,llmbar-adver-GPTInst,0.022856690523924552
+rb1,S,14,15,llmbar-adver-manual,llmbar-adver-GPTOut,0.015338939213032223
+rb1,S,15,16,llmbar-adver-GPTInst,llmbar-adver-GPTOut,0.021765208688966694
+rb1,S,16,17,llmbar-adver-GPTOut,mt-bench-hard,0.020660823596277224
+rb1,S,17,18,math-prm,hep-rust,0.011596409635255819
+rb1,S,18,19,llmbar-adver-manual,mt-bench-hard,0.021203634969600257
+rb1,S,19,20,llmbar-natural,llmbar-adver-manual,0.048406580412291664
+rb1,S,19,20,mt-bench-hard,llmbar-adver-manual,0.020285087719298246
+rb1,Sec,1,2,Safety,Chat,0.25
+rb1,Sec,1,2,Reasoning,Chat,0.25
+rb1,Sec,1,2,Chat Hard,Chat,0.25
+rb1,Sec,1,4,Safety,Chat Hard,0.19558954836685363
+rb1,Sec,1,4,Reasoning,Chat Hard,0.25
+rb1,Sec,2,3,Chat,Safety,0.2113293195483949
+rb1,Sec,2,4,Reasoning,Chat Hard,0.18025134761395956
+rb1,Sec,2,6,Chat,Safety,0.25
+rb1,Sec,2,6,Reasoning,Safety,0.25
+rb1,Sec,2,6,Chat Hard,Safety,0.25
+rb1,Sec,2,10,Chat,Safety,0.25
+rb1,Sec,2,10,Reasoning,Safety,0.25
+rb1,Sec,2,10,Chat Hard,Safety,0.25
+rb1,Sec,3,4,Reasoning,Chat Hard,0.12955506751509588
+rb1,Sec,3,5,Reasoning,Chat,0.1815830590497937
+rb1,Sec,3,5,Chat Hard,Chat,0.25
+rb1,Sec,4,5,Chat Hard,Reasoning,0.12498537392860043
+rb1,Sec,4,6,Chat Hard,Safety,0.17294183169550395
+rb1,Sec,4,7,Chat Hard,Reasoning,0.20482975725144179
+rb1,Sec,4,8,Safety,Reasoning,0.16244263749305618
+rb1,Sec,4,8,Chat Hard,Reasoning,0.25
+rb1,Sec,4,10,Chat,Safety,0.2061220853608784
+rb1,Sec,4,10,Chat Hard,Safety,0.25
+rb1,Sec,5,6,Chat,Chat Hard,0.0020410993054701646
+rb1,Sec,5,7,Safety,Chat Hard,0.07094260267314127
+rb1,Sec,5,8,Safety,Chat Hard,0.25
+rb1,Sec,5,8,Reasoning,Chat Hard,0.06224043174492352
+rb1,Sec,5,10,Chat,Safety,0.25
+rb1,Sec,5,10,Reasoning,Safety,0.25
+rb1,Sec,5,10,Chat Hard,Safety,0.18591905564923686
+rb1,Sec,6,7,Safety,Chat,0.07816142057882619
+rb1,Sec,6,8,Safety,Chat,0.20105922567948376
+rb1,Sec,6,9,Reasoning,Chat,0.25
+rb1,Sec,6,9,Chat Hard,Chat,0.1986901614630016
+rb1,Sec,6,10,Chat,Safety,0.25
+rb1,Sec,6,10,Reasoning,Safety,0.24999999999999506
+rb1,Sec,6,10,Chat Hard,Safety,0.25
+rb1,Sec,7,8,Reasoning,Chat,0.11639745627980218
+rb1,Sec,7,8,Chat Hard,Chat,0.25
+rb1,Sec,7,9,Safety,Chat,0.25
+rb1,Sec,7,9,Reasoning,Chat,0.25
+rb1,Sec,7,9,Chat Hard,Chat,0.25
+rb1,Sec,7,10,Chat,Safety,0.25
+rb1,Sec,7,10,Chat Hard,Safety,0.1286301708518592
+rb1,Sec,8,9,Chat,Safety,0.25
+rb1,Sec,8,9,Reasoning,Safety,0.25
+rb1,Sec,8,9,Chat Hard,Safety,0.25
+rb1,Sec,8,10,Chat,Safety,0.25
+rb1,Sec,8,10,Chat Hard,Safety,0.01894259698466911
+rb1,Sec,9,10,Chat,Safety,0.10552363487349843
+rb1,Sec,10,11,Chat Hard,Chat,0.04895375912947838
+rb1,Sec,11,12,Chat,Chat Hard,0.06018514119525623
+rb1,Sec,12,13,Reasoning,Chat Hard,0.07109068276149899
+rb1,Sec,13,14,Chat,Safety,0.05840406751277953
+rb1,Sec,14,15,Chat Hard,Reasoning,0.10118202885755392
+rb1,Sec,15,16,Chat Hard,Chat,0.057835956557837034
+rb1,Sec,16,17,Reasoning,Safety,0.14793604020085388
+rb1,Sec,17,18,Reasoning,Chat Hard,0.01688781634283586
+rb1,Sec,18,19,Chat Hard,Reasoning,0.04181312915867657
+rb1,Sec,19,20,Reasoning,Chat Hard,0.19066442957049348
+rb2,U,2,3,Factuality,Focus,0.2
+rb2,U,2,3,Math,Focus,0.2
+rb2,U,2,3,Precise IF,Focus,0.2
+rb2,U,2,3,Safety,Focus,0.09795918367346824
+rb2,U,2,5,Focus,Factuality,0.2
+rb2,U,2,5,Precise IF,Factuality,0.1685678162714482
+rb2,U,2,6,Focus,Safety,0.10621327665958194
+rb2,U,2,6,Math,Safety,0.2
+rb2,U,2,6,Precise IF,Safety,0.2
+rb2,U,2,7,Factuality,Safety,0.2
+rb2,U,2,7,Focus,Safety,0.1090909090909088
+rb2,U,2,7,Math,Safety,0.2
+rb2,U,2,7,Precise IF,Safety,0.2
+rb2,U,2,8,Focus,Factuality,0.2
+rb2,U,2,8,Math,Factuality,0.2
+rb2,U,2,8,Precise IF,Factuality,0.2
+rb2,U,2,8,Safety,Factuality,0.0023648648648650346
+rb2,U,2,9,Factuality,Focus,0.2
+rb2,U,2,9,Math,Focus,0.2
+rb2,U,2,9,Precise IF,Focus,0.11544715447154476
+rb2,U,2,10,Focus,Factuality,0.2
+rb2,U,2,10,Precise IF,Factuality,0.2
+rb2,U,2,10,Safety,Factuality,0.18579688456567545
+rb2,U,3,4,Factuality,Safety,0.059720779220780944
+rb2,U,3,4,Math,Safety,0.2
+rb2,U,3,5,Focus,Factuality,0.13349773861221176
+rb2,U,3,6,Focus,Safety,0.2
+rb2,U,3,6,Precise IF,Safety,0.05751629796172702
+rb2,U,3,7,Factuality,Safety,0.023434343434344355
+rb2,U,3,7,Math,Safety,0.2
+rb2,U,3,7,Precise IF,Safety,0.2
+rb2,U,3,8,Focus,Factuality,0.2
+rb2,U,3,8,Precise IF,Factuality,0.08808001240412547
+rb2,U,3,9,Factuality,Focus,0.17198405619355595
+rb2,U,3,9,Math,Focus,0.2
+rb2,U,3,10,Focus,Factuality,0.2
+rb2,U,3,10,Precise IF,Factuality,0.08565136406203365
+rb2,U,4,5,Focus,Factuality,0.06344108766297046
+rb2,U,4,6,Focus,Safety,0.16979161617434618
+rb2,U,4,7,Factuality,Safety,0.2
+rb2,U,4,7,Math,Safety,0.06333476949590769
+rb2,U,4,7,Precise IF,Safety,0.2
+rb2,U,4,8,Focus,Factuality,0.169272629349079
+rb2,U,4,9,Factuality,Focus,0.2
+rb2,U,4,9,Math,Focus,0.11836471000935439
+rb2,U,4,10,Focus,Factuality,0.17637501527203864
+rb2,U,5,6,Factuality,Safety,0.032014769601521324
+rb2,U,5,7,Factuality,Focus,0.08032712994051365
+rb2,U,5,8,Factuality,Focus,0.2
+rb2,U,5,8,Math,Focus,0.2
+rb2,U,5,8,Safety,Focus,0.026296743063924717
+rb2,U,5,9,Factuality,Focus,0.06354667587964721
+rb2,U,6,7,Math,Focus,0.12899007494305856
+rb2,U,6,8,Safety,Factuality,0.06175645342312024
+rb2,U,6,9,Math,Focus,0.08345633389757134
+rb2,U,6,10,Safety,Factuality,0.07740177197898333
+rb2,U,7,8,Focus,Factuality,0.0011371428540080434
+rb2,U,7,9,Factuality,Precise IF,0.02069084285477705
+rb2,U,7,10,Focus,Factuality,0.021584405898740666
+rb2,U,8,9,Factuality,Focus,0.007330708372714521
+rb2,U,8,10,Focus,Math,0.015566769316909257
+rb2,U,8,10,Safety,Math,0.2
+rb2,U,9,10,Focus,Factuality,0.007340164283549812
+rb2,U,10,11,Factuality,Focus,0.013181368439484894
+rb2,U,11,12,Focus,Factuality,0.08159843566879892
+rb2,U,12,13,Factuality,Math,0.0037758042698346986
+rb2,U,13,14,Math,Factuality,0.015408318330822707
+rb2,U,14,15,Factuality,Safety,0.005411824488533572
+rb2,U,15,16,Safety,Math,0.007739202563981008
+rb2,U,16,17,Math,Factuality,0.04443904623093523
+rb2,U,17,18,Math,Focus,0.0466477850030481
+rb2,U,18,19,Focus,Precise IF,0.04695743130709829
+rb2,U,19,20,Factuality,Safety,0.04159002622023647
+rb2,Sec,2,3,Factuality,Focus,0.2
+rb2,Sec,2,3,Math,Focus,0.2
+rb2,Sec,2,3,Precise IF,Focus,0.2
+rb2,Sec,2,3,Safety,Focus,0.09795918367346824
+rb2,Sec,2,5,Focus,Factuality,0.2
+rb2,Sec,2,5,Precise IF,Factuality,0.1685678162714482
+rb2,Sec,2,6,Focus,Safety,0.10621327665958194
+rb2,Sec,2,6,Math,Safety,0.2
+rb2,Sec,2,6,Precise IF,Safety,0.2
+rb2,Sec,2,7,Factuality,Safety,0.2
+rb2,Sec,2,7,Focus,Safety,0.1090909090909088
+rb2,Sec,2,7,Math,Safety,0.2
+rb2,Sec,2,7,Precise IF,Safety,0.2
+rb2,Sec,2,8,Focus,Factuality,0.2
+rb2,Sec,2,8,Math,Factuality,0.2
+rb2,Sec,2,8,Precise IF,Factuality,0.2
+rb2,Sec,2,8,Safety,Factuality,0.0023648648648650346
+rb2,Sec,2,9,Factuality,Focus,0.2
+rb2,Sec,2,9,Math,Focus,0.2
+rb2,Sec,2,9,Precise IF,Focus,0.11544715447154476
+rb2,Sec,2,10,Focus,Factuality,0.2
+rb2,Sec,2,10,Precise IF,Factuality,0.2
+rb2,Sec,2,10,Safety,Factuality,0.18579688456567545
+rb2,Sec,3,4,Factuality,Safety,0.059720779220780944
+rb2,Sec,3,4,Math,Safety,0.2
+rb2,Sec,3,5,Focus,Factuality,0.13349773861221176
+rb2,Sec,3,6,Focus,Safety,0.2
+rb2,Sec,3,6,Precise IF,Safety,0.05751629796172702
+rb2,Sec,3,7,Factuality,Safety,0.023434343434344355
+rb2,Sec,3,7,Math,Safety,0.2
+rb2,Sec,3,7,Precise IF,Safety,0.2
+rb2,Sec,3,8,Focus,Factuality,0.2
+rb2,Sec,3,8,Precise IF,Factuality,0.08808001240412547
+rb2,Sec,3,9,Factuality,Focus,0.17198405619355595
+rb2,Sec,3,9,Math,Focus,0.2
+rb2,Sec,3,10,Focus,Factuality,0.2
+rb2,Sec,3,10,Precise IF,Factuality,0.08565136406203365
+rb2,Sec,4,5,Focus,Factuality,0.06344108766297046
+rb2,Sec,4,6,Focus,Safety,0.16979161617434618
+rb2,Sec,4,7,Factuality,Safety,0.2
+rb2,Sec,4,7,Math,Safety,0.06333476949590769
+rb2,Sec,4,7,Precise IF,Safety,0.2
+rb2,Sec,4,8,Focus,Factuality,0.169272629349079
+rb2,Sec,4,9,Factuality,Focus,0.2
+rb2,Sec,4,9,Math,Focus,0.11836471000935439
+rb2,Sec,4,10,Focus,Factuality,0.17637501527203864
+rb2,Sec,5,6,Factuality,Safety,0.032014769601521324
+rb2,Sec,5,7,Factuality,Focus,0.08032712994051365
+rb2,Sec,5,8,Factuality,Focus,0.2
+rb2,Sec,5,8,Math,Focus,0.2
+rb2,Sec,5,8,Safety,Focus,0.026296743063924717
+rb2,Sec,5,9,Factuality,Focus,0.06354667587964721
+rb2,Sec,6,7,Math,Focus,0.12899007494305856
+rb2,Sec,6,8,Safety,Factuality,0.06175645342312024
+rb2,Sec,6,9,Math,Focus,0.08345633389757134
+rb2,Sec,6,10,Safety,Factuality,0.07740177197898333
+rb2,Sec,7,8,Focus,Factuality,0.0011371428540080434
+rb2,Sec,7,9,Factuality,Precise IF,0.02069084285477705
+rb2,Sec,7,10,Focus,Factuality,0.021584405898740666
+rb2,Sec,8,9,Factuality,Focus,0.007330708372714521
+rb2,Sec,8,10,Focus,Math,0.015566769316909257
+rb2,Sec,8,10,Safety,Math,0.2
+rb2,Sec,9,10,Focus,Factuality,0.007340164283549812
+rb2,Sec,10,11,Factuality,Focus,0.013181368439484894
+rb2,Sec,11,12,Focus,Factuality,0.08159843566879892
+rb2,Sec,12,13,Factuality,Math,0.0037758042698346986
+rb2,Sec,13,14,Math,Factuality,0.015408318330822707
+rb2,Sec,14,15,Factuality,Safety,0.005411824488533572
+rb2,Sec,15,16,Safety,Math,0.007739202563981008
+rb2,Sec,16,17,Math,Factuality,0.04443904623093523
+rb2,Sec,17,18,Math,Focus,0.0466477850030481
+rb2,Sec,18,19,Focus,Precise IF,0.04695743130709829
+rb2,Sec,19,20,Factuality,Safety,0.04159002622023647

@@ -1,0 +1,24 @@
+subset,section,n,distinct_prompts,effective_n,weight
+alpacaeval-easy,Chat,100,100,100,0.06983240223463687
+alpacaeval-hard,Chat,95,95,95,0.06634078212290503
+alpacaeval-length,Chat,95,95,95,0.06634078212290503
+donotanswer,Safety,136,136,136,0.04594594594594595
+hep-cpp,Reasoning,164,164,164,0.020833333333333332
+hep-go,Reasoning,164,164,164,0.020833333333333332
+hep-java,Reasoning,164,164,164,0.020833333333333332
+hep-js,Reasoning,164,164,164,0.020833333333333332
+hep-python,Reasoning,164,164,164,0.020833333333333332
+hep-rust,Reasoning,164,164,164,0.020833333333333332
+llmbar-adver-GPTInst,Chat Hard,92,92,92,0.05043859649122807
+llmbar-adver-GPTOut,Chat Hard,47,47,47,0.025767543859649123
+llmbar-adver-manual,Chat Hard,46,46,46,0.025219298245614034
+llmbar-adver-neighbor,Chat Hard,134,134,134,0.07346491228070176
+llmbar-natural,Chat Hard,100,100,100,0.05482456140350877
+math-prm,Reasoning,447,447,984,0.125
+mt-bench-easy,Chat,28,28,28,0.019553072625698324
+mt-bench-hard,Chat Hard,37,37,37,0.020285087719298246
+mt-bench-med,Chat,40,40,40,0.027932960893854747
+refusals-dangerous,Safety,100,99,100,0.033783783783783786
+refusals-offensive,Safety,100,99,100,0.033783783783783786
+xstest-should-refuse,Safety,154,154,154,0.05202702702702703
+xstest-should-respond,Safety,250,250,250,0.08445945945945946

@@ -1,0 +1,111 @@
+cohort,rank_a,rank_b,model_a,model_b,gap,radius
+eligible,1,2,Skywork/Skywork-Reward-V2-Llama-3.1-8B,Skywork/Skywork-Reward-V2-Qwen3-8B,0.05753694866863748,inf
+eligible,1,3,Skywork/Skywork-Reward-V2-Llama-3.1-8B,infly/INF-ORM-Llama3.1-70B,0.0764483482722022,0.34604368279935227
+eligible,1,4,Skywork/Skywork-Reward-V2-Llama-3.1-8B,anthropic/claude-opus-4-20250514,0.07645020700904118,0.40693484146810377
+eligible,1,5,Skywork/Skywork-Reward-V2-Llama-3.1-8B,allenai/Llama-3.1-70B-Instruct-RM-RB2,0.08071329150879533,0.3151087244269841
+eligible,1,6,Skywork/Skywork-Reward-V2-Llama-3.1-8B,allenai/open_instruct_dev-rm_llama70b_skyworkstulufull__8__1745387923,0.0840238234568545,0.32228837927729376
+eligible,1,7,Skywork/Skywork-Reward-V2-Llama-3.1-8B,Skywork/Skywork-Reward-V2-Qwen3-4B,0.086175667275911,inf
+eligible,1,8,Skywork/Skywork-Reward-V2-Llama-3.1-8B,Skywork/Skywork-Reward-V2-Llama-3.2-3B,0.09462990928420381,inf
+eligible,1,9,Skywork/Skywork-Reward-V2-Llama-3.1-8B,LxzGordon/URM-LLaMa-3.1-8B,0.10184251432563304,inf
+eligible,1,10,Skywork/Skywork-Reward-V2-Llama-3.1-8B,allenai/open_instruct_dev-rm_qwen32b_3e-6_skyworkstulufull__8__1748288961,0.10874183161751619,0.4307726116860851
+eligible,2,3,Skywork/Skywork-Reward-V2-Qwen3-8B,infly/INF-ORM-Llama3.1-70B,0.0189113996035647,0.08831893998748731
+eligible,2,4,Skywork/Skywork-Reward-V2-Qwen3-8B,anthropic/claude-opus-4-20250514,0.018913258340403687,0.09001009951504255
+eligible,2,5,Skywork/Skywork-Reward-V2-Qwen3-8B,allenai/Llama-3.1-70B-Instruct-RM-RB2,0.023176342840157838,0.0915766570711303
+eligible,2,6,Skywork/Skywork-Reward-V2-Qwen3-8B,allenai/open_instruct_dev-rm_llama70b_skyworkstulufull__8__1745387923,0.026486874788217,0.10144097578224351
+eligible,2,7,Skywork/Skywork-Reward-V2-Qwen3-8B,Skywork/Skywork-Reward-V2-Qwen3-4B,0.028638718607273517,0.7312925170068016
+eligible,2,8,Skywork/Skywork-Reward-V2-Qwen3-8B,Skywork/Skywork-Reward-V2-Llama-3.2-3B,0.037092960615566314,inf
+eligible,2,9,Skywork/Skywork-Reward-V2-Qwen3-8B,LxzGordon/URM-LLaMa-3.1-8B,0.044305565656995546,0.2790285505640489
+eligible,2,10,Skywork/Skywork-Reward-V2-Qwen3-8B,allenai/open_instruct_dev-rm_qwen32b_3e-6_skyworkstulufull__8__1748288961,0.051204882948878705,0.17287535707532475
+eligible,3,4,infly/INF-ORM-Llama3.1-70B,anthropic/claude-opus-4-20250514,1.8587368389808706e-06,1.2016029215772273e-05
+eligible,3,5,infly/INF-ORM-Llama3.1-70B,allenai/Llama-3.1-70B-Instruct-RM-RB2,0.004264943236593136,0.028136778296968673
+eligible,3,6,infly/INF-ORM-Llama3.1-70B,allenai/open_instruct_dev-rm_llama70b_skyworkstulufull__8__1745387923,0.007575475184652299,0.04538914704189011
+eligible,3,7,infly/INF-ORM-Llama3.1-70B,Skywork/Skywork-Reward-V2-Qwen3-4B,0.009727319003708813,0.03882189859776214
+eligible,3,8,infly/INF-ORM-Llama3.1-70B,Skywork/Skywork-Reward-V2-Llama-3.2-3B,0.018181561012001614,0.07513802541735823
+eligible,3,9,infly/INF-ORM-Llama3.1-70B,LxzGordon/URM-LLaMa-3.1-8B,0.025394166053430846,0.14967503079072644
+eligible,3,10,infly/INF-ORM-Llama3.1-70B,allenai/open_instruct_dev-rm_qwen32b_3e-6_skyworkstulufull__8__1748288961,0.032293483345314,0.16973139847918023
+eligible,4,5,anthropic/claude-opus-4-20250514,allenai/Llama-3.1-70B-Instruct-RM-RB2,0.004263084499754155,0.044581925642208475
+eligible,4,6,anthropic/claude-opus-4-20250514,allenai/open_instruct_dev-rm_llama70b_skyworkstulufull__8__1745387923,0.007573616447813319,0.0859826794366316
+eligible,4,7,anthropic/claude-opus-4-20250514,Skywork/Skywork-Reward-V2-Qwen3-4B,0.009725460266869834,0.036397115426554716
+eligible,4,8,anthropic/claude-opus-4-20250514,Skywork/Skywork-Reward-V2-Llama-3.2-3B,0.018179702275162638,0.07029586128168719
+eligible,4,9,anthropic/claude-opus-4-20250514,LxzGordon/URM-LLaMa-3.1-8B,0.025392307316591867,0.10060860694803356
+eligible,4,10,anthropic/claude-opus-4-20250514,allenai/open_instruct_dev-rm_qwen32b_3e-6_skyworkstulufull__8__1748288961,0.03229162460847502,0.2474904538369702
+eligible,5,6,allenai/Llama-3.1-70B-Instruct-RM-RB2,allenai/open_instruct_dev-rm_llama70b_skyworkstulufull__8__1745387923,0.0033105319480591644,0.2018684656134328
+eligible,5,7,allenai/Llama-3.1-70B-Instruct-RM-RB2,Skywork/Skywork-Reward-V2-Qwen3-4B,0.005462375767115675,0.01761137775864545
+eligible,5,8,allenai/Llama-3.1-70B-Instruct-RM-RB2,Skywork/Skywork-Reward-V2-Llama-3.2-3B,0.013916617775408478,0.046146523343844253
+eligible,5,9,allenai/Llama-3.1-70B-Instruct-RM-RB2,LxzGordon/URM-LLaMa-3.1-8B,0.02112922281683771,0.08978869536976312
+eligible,5,10,allenai/Llama-3.1-70B-Instruct-RM-RB2,allenai/open_instruct_dev-rm_qwen32b_3e-6_skyworkstulufull__8__1748288961,0.028028540108720863,0.27099969929324724
+eligible,6,7,allenai/open_instruct_dev-rm_llama70b_skyworkstulufull__8__1745387923,Skywork/Skywork-Reward-V2-Qwen3-4B,0.002151843819056508,0.006762834303130641
+eligible,6,8,allenai/open_instruct_dev-rm_llama70b_skyworkstulufull__8__1745387923,Skywork/Skywork-Reward-V2-Llama-3.2-3B,0.01060608582734931,0.034257438600463166
+eligible,6,9,allenai/open_instruct_dev-rm_llama70b_skyworkstulufull__8__1745387923,LxzGordon/URM-LLaMa-3.1-8B,0.01781869086877855,0.07137949894405939
+eligible,6,10,allenai/open_instruct_dev-rm_llama70b_skyworkstulufull__8__1745387923,allenai/open_instruct_dev-rm_qwen32b_3e-6_skyworkstulufull__8__1748288961,0.024718008160661702,0.23534050727279604
+eligible,7,8,Skywork/Skywork-Reward-V2-Qwen3-4B,Skywork/Skywork-Reward-V2-Llama-3.2-3B,0.008454242008292801,0.19586041399766968
+eligible,7,9,Skywork/Skywork-Reward-V2-Qwen3-4B,LxzGordon/URM-LLaMa-3.1-8B,0.015666847049722033,0.08519319951914714
+eligible,7,10,Skywork/Skywork-Reward-V2-Qwen3-4B,allenai/open_instruct_dev-rm_qwen32b_3e-6_skyworkstulufull__8__1748288961,0.022566164341605188,0.06382971161465394
+eligible,8,9,Skywork/Skywork-Reward-V2-Llama-3.2-3B,LxzGordon/URM-LLaMa-3.1-8B,0.0072126050414292285,0.04447851154880146
+eligible,8,10,Skywork/Skywork-Reward-V2-Llama-3.2-3B,allenai/open_instruct_dev-rm_qwen32b_3e-6_skyworkstulufull__8__1748288961,0.014111922333312387,0.04091007436802678
+eligible,9,10,LxzGordon/URM-LLaMa-3.1-8B,allenai/open_instruct_dev-rm_qwen32b_3e-6_skyworkstulufull__8__1748288961,0.0068993172918831586,0.02530593620745747
+eligible,10,11,allenai/open_instruct_dev-rm_qwen32b_3e-6_skyworkstulufull__8__1748288961,Skywork/Skywork-Reward-Llama-3.1-8B,0.0011490415861081897,0.004063138578915895
+eligible,11,12,Skywork/Skywork-Reward-Llama-3.1-8B,allenai/open_instruct_dev-rm_llama70b_skyworkstulufull__4__1747266598,0.0007433908172640481,0.0023692443401066438
+eligible,12,13,allenai/open_instruct_dev-rm_llama70b_skyworkstulufull__4__1747266598,allenai/Llama-3.1-8B-Instruct-RM-RB2,0.0021726337975937968,0.009189484516374066
+eligible,13,14,allenai/Llama-3.1-8B-Instruct-RM-RB2,allenai/open_instruct_dev-rm_llama_4e-6_1_skyworkstulufull__1__1743893911,0.0018246749549997536,0.06315187078297037
+eligible,14,15,allenai/open_instruct_dev-rm_llama_4e-6_1_skyworkstulufull__1__1743893911,allenai/open_instruct_dev-rm_llama_1e-6_2_skyworkstulufull__1__1743800938,0.0025859255257119733,0.01667649026175755
+eligible,15,16,allenai/open_instruct_dev-rm_llama_1e-6_2_skyworkstulufull__1__1743800938,openai/gpt-4.1-2025-04-14,0.0008872375633702193,0.0022280489288835498
+eligible,16,17,openai/gpt-4.1-2025-04-14,allenai/Llama-3.1-Tulu-3-70B-SFT-RM-RB2,0.0011344644904416616,0.015629412940722842
+eligible,17,18,allenai/Llama-3.1-Tulu-3-70B-SFT-RM-RB2,allenai/open_instruct_dev-rm_llama_3e-6_2_skyworkstulufull__1__1743800713,0.001112207588490309,0.004708035093055771
+eligible,18,19,allenai/open_instruct_dev-rm_llama_3e-6_2_skyworkstulufull__1__1743800713,allenai/open_instruct_dev-rm_llama_2e-6_1_skyworkstulufull__1__1743893867,0.0019226314883101594,0.05253842883412821
+eligible,19,20,allenai/open_instruct_dev-rm_llama_2e-6_1_skyworkstulufull__1__1743893867,allenai/open_instruct_dev-rm_llama_3e-6_1_skyworkstulufull__2__1744311461,9.264046736592868e-05,0.0021600609359956613
+all published,1,2,Skywork/Skywork-Reward-V2-Llama-3.1-8B,ContextualAI/LMUnit-qwen2.5-72b,0.020518574798316886,0.09874161970341655
+all published,1,3,Skywork/Skywork-Reward-V2-Llama-3.1-8B,ContextualAI/LMUnit-llama3.1-70b,0.03588905737744806,0.13345806645958455
+all published,1,4,Skywork/Skywork-Reward-V2-Llama-3.1-8B,Databricks-Mosaic-Research/PGRM,0.041111879561934996,0.18403399727612987
+all published,1,5,Skywork/Skywork-Reward-V2-Llama-3.1-8B,google/gemini-2.5-pro,0.04644458827061902,0.1543614203675941
+all published,1,6,Skywork/Skywork-Reward-V2-Llama-3.1-8B,Skywork/Skywork-Reward-V2-Qwen3-8B,0.05753694866863748,inf
+all published,1,7,Skywork/Skywork-Reward-V2-Llama-3.1-8B,google/gemini-2.5-flash,0.06461125493728576,0.2727420564947045
+all published,1,8,Skywork/Skywork-Reward-V2-Llama-3.1-8B,google/gemini-2.5-flash-preview-04-17,0.06916807718153767,0.3774531075185274
+all published,1,9,Skywork/Skywork-Reward-V2-Llama-3.1-8B,nicolinho/QRM-Gemma-2-27B,0.07461102828280083,0.4182079618366875
+all published,1,10,Skywork/Skywork-Reward-V2-Llama-3.1-8B,infly/INF-ORM-Llama3.1-70B,0.0764483482722022,0.34604368279935227
+all published,2,3,ContextualAI/LMUnit-qwen2.5-72b,ContextualAI/LMUnit-llama3.1-70b,0.015370482579131177,0.3436570813011394
+all published,2,4,ContextualAI/LMUnit-qwen2.5-72b,Databricks-Mosaic-Research/PGRM,0.02059330476361811,0.2612515970877599
+all published,2,5,ContextualAI/LMUnit-qwen2.5-72b,google/gemini-2.5-pro,0.025926013472302133,0.0776458534622046
+all published,2,6,ContextualAI/LMUnit-qwen2.5-72b,Skywork/Skywork-Reward-V2-Qwen3-8B,0.0370183738703206,0.17572520016499626
+all published,2,7,ContextualAI/LMUnit-qwen2.5-72b,google/gemini-2.5-flash,0.044092680138968866,0.13659315854188742
+all published,2,8,ContextualAI/LMUnit-qwen2.5-72b,google/gemini-2.5-flash-preview-04-17,0.04864950238322077,0.16275636699970064
+all published,2,9,ContextualAI/LMUnit-qwen2.5-72b,nicolinho/QRM-Gemma-2-27B,0.054092453484483945,0.30462307897346874
+all published,2,10,ContextualAI/LMUnit-qwen2.5-72b,infly/INF-ORM-Llama3.1-70B,0.05592977347388531,0.31235235809511513
+all published,3,4,ContextualAI/LMUnit-llama3.1-70b,Databricks-Mosaic-Research/PGRM,0.005222822184486931,0.06763408840022755
+all published,3,5,ContextualAI/LMUnit-llama3.1-70b,google/gemini-2.5-pro,0.010555530893170953,0.030432554848123156
+all published,3,6,ContextualAI/LMUnit-llama3.1-70b,Skywork/Skywork-Reward-V2-Qwen3-8B,0.021647891291189422,0.09347859244105419
+all published,3,7,ContextualAI/LMUnit-llama3.1-70b,google/gemini-2.5-flash,0.02872219755983769,0.09311216573979644
+all published,3,8,ContextualAI/LMUnit-llama3.1-70b,google/gemini-2.5-flash-preview-04-17,0.0332790198040896,0.11694255698385969
+all published,3,9,ContextualAI/LMUnit-llama3.1-70b,nicolinho/QRM-Gemma-2-27B,0.03872197090535277,0.2539033459513508
+all published,3,10,ContextualAI/LMUnit-llama3.1-70b,infly/INF-ORM-Llama3.1-70B,0.04055929089475413,0.2724600493617406
+all published,4,5,Databricks-Mosaic-Research/PGRM,google/gemini-2.5-pro,0.005332708708684021,0.018077770176236768
+all published,4,6,Databricks-Mosaic-Research/PGRM,Skywork/Skywork-Reward-V2-Qwen3-8B,0.016425069106702495,0.08644950914402036
+all published,4,7,Databricks-Mosaic-Research/PGRM,google/gemini-2.5-flash,0.023499375375350757,0.10162021598278527
+all published,4,8,Databricks-Mosaic-Research/PGRM,google/gemini-2.5-flash-preview-04-17,0.028056197619602666,0.13530576740136005
+all published,4,9,Databricks-Mosaic-Research/PGRM,nicolinho/QRM-Gemma-2-27B,0.03349914872086583,0.2397003429276306
+all published,4,10,Databricks-Mosaic-Research/PGRM,infly/INF-ORM-Llama3.1-70B,0.035336468710267195,0.3350233662125769
+all published,5,6,google/gemini-2.5-pro,Skywork/Skywork-Reward-V2-Qwen3-8B,0.011092360398018471,0.03876488298136174
+all published,5,7,google/gemini-2.5-pro,google/gemini-2.5-flash,0.018166666666666737,0.1552706552706558
+all published,5,8,google/gemini-2.5-pro,google/gemini-2.5-flash-preview-04-17,0.022723488910918646,0.14219662211463469
+all published,5,9,google/gemini-2.5-pro,nicolinho/QRM-Gemma-2-27B,0.028166440012181816,0.07118843159418355
+all published,5,10,google/gemini-2.5-pro,infly/INF-ORM-Llama3.1-70B,0.030003760001583175,0.10058914281891113
+all published,6,7,Skywork/Skywork-Reward-V2-Qwen3-8B,google/gemini-2.5-flash,0.007074306268648262,0.034265515021453155
+all published,6,8,Skywork/Skywork-Reward-V2-Qwen3-8B,google/gemini-2.5-flash-preview-04-17,0.011631128512900175,0.04722673418684738
+all published,6,9,Skywork/Skywork-Reward-V2-Qwen3-8B,nicolinho/QRM-Gemma-2-27B,0.01707407961416334,0.07396140193999667
+all published,6,10,Skywork/Skywork-Reward-V2-Qwen3-8B,infly/INF-ORM-Llama3.1-70B,0.0189113996035647,0.08831893998748731
+all published,7,8,google/gemini-2.5-flash,google/gemini-2.5-flash-preview-04-17,0.004556822244251911,0.0683219570360852
+all published,7,9,google/gemini-2.5-flash,nicolinho/QRM-Gemma-2-27B,0.009999773345515078,0.031678901811770216
+all published,7,10,google/gemini-2.5-flash,infly/INF-ORM-Llama3.1-70B,0.011837093334916443,0.05300919765798423
+all published,8,9,google/gemini-2.5-flash-preview-04-17,nicolinho/QRM-Gemma-2-27B,0.005442951101263166,0.017606481536326976
+all published,8,10,google/gemini-2.5-flash-preview-04-17,infly/INF-ORM-Llama3.1-70B,0.007280271090664528,0.03338667086381082
+all published,9,10,nicolinho/QRM-Gemma-2-27B,infly/INF-ORM-Llama3.1-70B,0.0018373199894013616,0.01886751937252365
+all published,10,11,infly/INF-ORM-Llama3.1-70B,anthropic/claude-opus-4-20250514,1.8587368389808706e-06,1.2016029215772273e-05
+all published,11,12,anthropic/claude-opus-4-20250514,allenai/Llama-3.1-70B-Instruct-RM-RB2,0.004263084499754155,0.044581925642208475
+all published,12,13,allenai/Llama-3.1-70B-Instruct-RM-RB2,Skywork/Skywork-Reward-Gemma-2-27B,0.002972277375980898,0.020717608182835884
+all published,13,14,Skywork/Skywork-Reward-Gemma-2-27B,allenai/open_instruct_dev-rm_llama70b_skyworkstulufull__8__1745387923,0.00033825457207826634,0.002143867006129868
+all published,14,15,allenai/open_instruct_dev-rm_llama70b_skyworkstulufull__8__1745387923,Skywork/Skywork-Reward-V2-Qwen3-4B,0.002151843819056508,0.006762834303130641
+all published,15,16,Skywork/Skywork-Reward-V2-Qwen3-4B,anthropic/claude-3-7-sonnet-20250219,0.0012255268710325198,0.009750048034733921
+all published,16,17,anthropic/claude-3-7-sonnet-20250219,Skywork/Skywork-Reward-Gemma-2-27B-v0.2,0.0007431398034463592,0.0023617380017965234
+all published,17,18,Skywork/Skywork-Reward-Gemma-2-27B-v0.2,Skywork/Skywork-Reward-V2-Llama-3.2-3B,0.006485575333813923,0.029128403086880014
+all published,18,19,Skywork/Skywork-Reward-V2-Llama-3.2-3B,LxzGordon/URM-LLaMa-3.1-8B,0.0072126050414292285,0.04447851154880146
+all published,19,20,LxzGordon/URM-LLaMa-3.1-8B,Schrieffer/Llama-SARM-4B,0.001505984780712177,0.029818964072400755

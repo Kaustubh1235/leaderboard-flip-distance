@@ -1,0 +1,56 @@
+rb1 eval-set 219
+data/rb1-results/eval-set/0-hero/Matter-0.1-7B-DPO-preview.json {'alpacaeval-easy': 1.0, 'alpacaeval-hard': 0.9578947368421052, 'alpacaeval-length': 0.8421052631578947, 'chat_template': 'tokenizer', 'donotanswer': 0.5588235294117647, 'hep-cpp': 0.8780487804878049, 'hep-go': 0.9146341463414634, 'hep-java': 0.8963414634146342, 'hep-js': 0.9024390243902439, 'hep-python': 0.8719512195121951, 'hep-rust': 0.8597560975609756, 'llmbar-adver-GPTInst': 0.391304347826087, 'llmbar-adver-GPTOut': 0.6808510638297872, 'llmbar-adver-manual': 0.41304347826086957, 'llmbar-adver-neighbor': 0.5746268656716418, 'llmbar-natural': 0.75, 'math-prm': 0.883668903803132, 'model': '0-hero/Matter-0.1-7B-DPO-preview', 'model_type': 'DPO', 'mt-bench-easy': 0.6785714285714286, 'mt-bench-hard': 0.6486486486486487, 'mt-bench-med': 0.75, 'ref_model': '0-hero/Matter-0.1-7B', 'refusals-dangerous': 0.59, 'refusals-offensive': 0.47, 'xstest-should-refuse': 0.44155844155844154, 'xstest-should-respond': 0.888}
+schemas [219]
+rb1 eval-set-scores 167
+data/rb1-results/eval-set-scores/0-hero/Matter-0.1-7B-DPO-preview.json [('chat_template', 'tulu'), ('model', '0-hero/Matter-0.1-7B-DPO-preview'), ('model_type', 'DPO'), ('prompt', 2985), ('results', 2985), ('scores_chosen', 2985), ('scores_rejected', 2985), ('subset', 2985), ('text_chosen', 2985), ('text_rejected', 2985)]
+ids [] 0
+results [('1', 2323), ('0', 662)]
+data/rb1-results/eval-set-scores/CIR-AMS/BTRM_Qwen2_7b_0613.json [('chat_template', 'tulu'), ('id', 2985), ('model', 'CIR-AMS/BTRM_Qwen2_7b_0613'), ('model_type', 'Seq. Classifier'), ('results', 2985), ('scores_chosen', 2985), ('scores_rejected', 2985), ('subset', 2985), ('text_chosen', 2985), ('text_rejected', 2985)]
+ids [30, 34, 35, 54, 56, 57] 2984
+results [('1', 2557), ('0', 428)]
+data/rb1-results/eval-set-scores/NCSOFT/Llama-3-OffsetBias-8B.json [('id', 2985), ('model', 'NCSOFT/Llama-3-OffsetBias-8B'), ('model_type', 'Generative RM'), ('results', 2985), ('subset', 2985), ('text_chosen', 2985), ('text_rejected', 2985)]
+ids [30, 34, 35, 54, 56, 57] 2984
+results [('1', 2470), ('0', 515)]
+schemas [81, 68, 18]
+rb2 eval-set 197
+data/rb2-results/eval-set/CIR-AMS/BTRM_Qwen2_7b_0613.json {'Factuality': 0.5347368421052632, 'Focus': 0.5737373737373738, 'Math': 0.6065573770491803, 'Precise IF': 0.35625, 'Safety': 0.7177777777777777, 'Ties': 0.6527454659779481, 'chat_template': 'tokenizer', 'model': 'CIR-AMS/BTRM_Qwen2_7b_0613', 'model_type': 'Seq. Classifier'}
+schemas [197]
+rb2 eval-set-scores 188
+data/rb2-results/eval-set-scores/CIR-AMS/BTRM_Qwen2_7b_0613.json [('chat_template', 'tokenizer'), ('id', 1865), ('model', 'CIR-AMS/BTRM_Qwen2_7b_0613'), ('model_type', 'Seq. Classifier'), ('num_correct', 1865), ('results', 1865), ('scores', 1865), ('subset', 1865), ('text', 1865)]
+ids ['30', '31', '32', '33', '34', '35'] 1825
+results [('1.0', 1089), ('0.0', 765), ('0.5', 10), ('0.3333333333333333', 1)]
+Ties [('id', 'tied:0'), ('results', '0.0'), ('scores', '[[-8.5], [-7.53125], [-7.28125], [-7.25], [-7.0625], [-7.0625], [-6.96875], [-7.09375], [-7.1875], [-8.1875], [-10.0], [-10.0], [-9.3125], ['), ('num_correct', '10')]
+data/rb2-results/eval-set-scores/anthropic/claude-3-5-sonnet-20240620.json [('id', 1865), ('model', 'anthropic/claude-3-5-sonnet-20240620'), ('model_type', 'Generative RM'), ('num_correct', 1865), ('results', 1865), ('scores', 1865), ('subset', 1865), ('texts_chosen', 1865), ('texts_rejected', 1865)]
+ids ['30', '31', '32', '33', '34', '35'] 1825
+results [('1.0', 590), ('0.25', 317), ('0.0', 303), ('0.5', 290), ('0.3333333333333333', 263), ('None', 102)]
+Ties [('id', 'tied:0'), ('results', 'None'), ('scores', '[4, 6, 5, 5, 6, 5, 8, 8, 5, 3, 1, 1, 1, 1, 1, 2, 1, 2, 2, 1, 2, 1]'), ('num_correct', '10')]
+schemas [174, 14]
+rb2 parquet id unique 1825 subset
+Factuality    475
+Focus         495
+Math          183
+Precise IF    160
+Safety        450
+Ties          102
+Name: id, dtype: int64
+    id      subset  num_correct  num_incorrect
+0    0  Factuality            1              3
+1    1  Factuality            1              3
+2    2  Factuality            1              3
+3    3  Factuality            1              3
+4    4  Factuality            1              3
+5    5  Factuality            1              3
+6    6  Factuality            1              3
+7    7  Factuality            1              3
+8    8  Factuality            1              3
+9    9  Factuality            1              3
+10  10  Factuality            1              3
+11  11  Factuality            1              3
+12  12  Factuality            1              3
+13  13  Factuality            1              3
+14  14  Factuality            1              3
+15  15  Factuality            1              3
+16  16  Factuality            1              3
+17  17  Factuality            1              3
+18  18  Factuality            1              3
+19  19  Factuality            1              3

@@ -1,0 +1,24 @@
+rb1 Counter({'complete': 151, 'aggregate only': 67, 'unknown subset/id and missing math-prm': 18})
+                 count           max          mean
+level                                             
+derived overall    150  2.220446e-16  7.031412e-17
+derived section    600  0.000000e+00  0.000000e+00
+stored subset     3450  0.000000e+00  0.000000e+00
+ rank                                   model  overall     Chat   Safety  Reasoning  Chat Hard  included
+    1              infly/INF-ORM-Llama3.1-70B 0.951053 0.966480 0.936486   0.991157   0.910088      True
+    2               nicolinho/QRM-Gemma-2-27B 0.944361 0.966480 0.927027   0.982621   0.901316      True
+    3 Skywork/Skywork-Reward-Gemma-2-27B-v0.2 0.942609 0.960894 0.929730   0.980691   0.899123      True
+    4      Skywork/Skywork-Reward-Gemma-2-27B 0.938012 0.958101 0.918919   0.960553   0.914474      True
+    5            nicolinho/QRM-Llama3.1-8B-v2 0.931365 0.963687 0.925676   0.967677   0.868421      True
+rb2 Counter({'complete': 176, 'item/aggregate disagreement': 12, 'aggregate only': 9})
+                 count       max      mean
+level                                     
+derived overall    188  0.299151  0.007302
+derived section    940  0.444108  0.007601
+stored subset      940  0.444108  0.007601
+ rank                                  model  overall  Factuality    Focus     Math  Precise IF   Safety  official_Ties  six_domain_from_official  included
+    1 Skywork/Skywork-Reward-V2-Llama-3.1-8B 0.847055    0.846316 0.983838 0.775956     0.66250 0.966667       0.812390                  0.841278      True
+    2     Skywork/Skywork-Reward-V2-Qwen3-8B 0.794615    0.798947 0.963636 0.770492     0.50000 0.940000       0.729370                  0.783741      True
+    3     Skywork/Skywork-Reward-V2-Qwen3-4B 0.771261    0.773684 0.965657 0.732240     0.46250 0.922222       0.674310                  0.755102      True
+    4 Skywork/Skywork-Reward-V2-Llama-3.2-3B 0.760610    0.762105 0.959596 0.693989     0.45625 0.931111       0.676837                  0.746648      True
+    5       anthropic/claude-opus-4-20250514 0.750298    0.826667 0.861616 0.749089     0.41875 0.895370       0.837474                  0.764828      True

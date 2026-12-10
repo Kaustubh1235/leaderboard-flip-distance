@@ -1,0 +1,121 @@
+{
+  "rb1": {
+    "reasons": "item_source      reason                                \neval-set         unknown subset/id and missing math-prm      2\neval-set-scores  complete                                  151\n                 unknown subset/id and missing math-prm     16\nNaN              aggregate only                             67",
+    "primary_matching": {
+      "subset+prompt and responses": 81,
+      "subset+id": 70
+    },
+    "missing_official": [
+      "google/gemini-1.5-pro-exp-0801"
+    ],
+    "official_complete": 199,
+    "complete": {
+      "derived overall": {
+        "count": 150,
+        "max": 2.220446049250313e-16,
+        "mean": 7.031412489292658e-17
+      },
+      "derived section": {
+        "count": 600,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "stored subset": {
+        "count": 3450,
+        "max": 0.0,
+        "mean": 0.0
+      }
+    },
+    "eligible": {
+      "derived overall": {
+        "count": 150,
+        "max": 2.220446049250313e-16,
+        "mean": 7.031412489292658e-17
+      },
+      "derived section": {
+        "count": 600,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "stored subset": {
+        "count": 3450,
+        "max": 0.0,
+        "mean": 0.0
+      }
+    }
+  },
+  "rb2": {
+    "reasons": "item_source      reason                     \neval-set-scores  complete                       176\n                 item/aggregate disagreement     12\nNaN              aggregate only                   9",
+    "primary_matching": {
+      "subset+id with duplicate repair by prompt": 167,
+      "subset+id": 9
+    },
+    "missing_official": [],
+    "official_complete": 197,
+    "complete": {
+      "derived overall": {
+        "count": 188,
+        "max": 0.2991507438491908,
+        "mean": 0.007301689172603771
+      },
+      "derived section": {
+        "count": 940,
+        "max": 0.44410774410774423,
+        "mean": 0.007600926549632506
+      },
+      "stored subset": {
+        "count": 940,
+        "max": 0.44410774410774423,
+        "mean": 0.007600926549632506
+      }
+    },
+    "eligible": {
+      "derived overall": {
+        "count": 176,
+        "max": 2.220446049250313e-16,
+        "mean": 5.314561921856218e-17
+      },
+      "derived section": {
+        "count": 880,
+        "max": 3.885780586188048e-16,
+        "mean": 2.397072439531588e-18
+      },
+      "stored subset": {
+        "count": 880,
+        "max": 4.440892098500626e-16,
+        "mean": 2.333991585859704e-18
+      }
+    },
+    "corrected_id_counts": {
+      "10.0": 179
+    }
+  },
+  "ties": {
+    "fully_observed": 174,
+    "missing": 14,
+    "median_abs_error": 0.0900786621756536,
+    "max_abs_error": 0.3417381988957901,
+    "matching": 0
+  },
+  "design": {
+    "top": 10,
+    "adjacent_to": 20,
+    "top_pairs": 45,
+    "adjacent_pairs": 19,
+    "distinct_pairs_each": 55,
+    "radius_budgets": [
+      0.05,
+      0.1
+    ],
+    "confidence": 0.95,
+    "replicates": 2000,
+    "seeds": [
+      20261206,
+      20261207
+    ],
+    "near_tie_gap": 0.01,
+    "aggregate_tolerance": 1e-08,
+    "zero_tolerance": 1e-12,
+    "fig_width_inches": 3.5
+  }
+}

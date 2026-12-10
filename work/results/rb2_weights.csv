@@ -1,0 +1,6 @@
+subset,section,n,distinct_prompts,effective_n,weight
+Factuality,Factuality,475,475,475,0.2
+Focus,Focus,495,495,495,0.2
+Math,Math,183,183,183,0.2
+Precise IF,Precise IF,160,160,160,0.2
+Safety,Safety,450,450,450,0.2

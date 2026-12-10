@@ -1,0 +1,167 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb,graphicx,url}
+\IfFileExists{work/results/radius_table.tex}{\def\resultsdir{work/results}}{\def\resultsdir{../work/results}}
+\newcommand{\Rad}{\mathcal{R}}
+\title{How Far Must a Benchmark Move? Exact Weight-Shift Radii for Reward-Model Leaderboards}
+\author{\IEEEauthorblockN{Kaustubh Arora}\IEEEauthorblockA{Independent Researcher}}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+How much benchmark weight must move before a reward-model lead disappears? We apply weight sensitivity analysis to item-level rankings, compute the smallest total-variation shift to a tie, and estimate its uncertainty by resampling prompts. The audit found missing PRM-Math results in 16 RewardBench files, a discrepancy between the mean item outcome and the published Ties score in all 174 RewardBench~2 runs with complete Ties outcomes (median absolute gap 9.01 percentage points), and discrepancies on other domains in 12 of 188 runs (maximum gap 44.41 percentage points). Among the 45 top-ten pairs on RewardBench, 23 reach a tie after moving at most 10\% of the weight among core subsets. On the five-domain reconstruction of RewardBench~2, 12 pairs reach a tie at that budget. Restoring Ties raises the count to 23 in the same model pool. Three models can reach first place within that budget on RewardBench, compared with only the incumbent on five-domain RewardBench~2.
+\end{abstract}
+
+\section{Introduction}
+
+On the four core sections of RewardBench (RB1), INF-ORM-Llama3.1-70B leads QRM-Gemma-2-27B by 0.67 percentage points. A reader who gives more weight to DoNotAnswer can erase that lead by transferring 6.07\% of the benchmark's weight from two other subsets. On RewardBench~2 (RB2), the leading model outscores its runner-up on every domain in our prompt-level analysis. No choice of weights on those domains takes the runner-up to a tie. Both conclusions follow from the released judgments without changing a prompt or rescoring a response.
+
+A leaderboard publishes an ordering at one particular mixture of tasks. For a reader deciding whether to rely on that ordering at another mixture, the size of a score gap leaves two questions open. Where does the higher-scoring model gain its advantage? How readily can stronger performance elsewhere offset that advantage? Total variation measures the answer to the second question in units of benchmark weight. The optimizing weights answer the first by identifying the subsets involved in the transfer.
+
+A weighted leaderboard is an additive model in multi-criteria decision analysis (MCDA). Subsets are criteria, submitted models are alternatives, and the weighted sum of subset scores ranks the alternatives. Building on classical analyses of changes in criteria weights \cite{triantaphyllou,wolters}, we make four contributions.
+\begin{itemize}
+\item We give a fractional-knapsack closed form for the pairwise total-variation radius, including the cases where section totals (S) or within-section shares (Sec) stay fixed.
+\item We estimate uncertainty in the radius with a paired, within-subset bootstrap that keeps each prompt's outcomes together across models.
+\item To our knowledge, this is the first application of minimum weight shifts to item-level reward-model leaderboards. On RB1 and RB2 we identify both the transfers that erase a pairwise lead and the submissions that can reach first place.
+\item We audit the released scores. Sixteen RB1 item files omit PRM-Math. For all 174 RB2 runs with complete Ties outcomes, the mean differs from the published Ties score (median absolute gap 9.01 percentage points). In 12 of 188 runs, at least one other domain differs from its published aggregate (maximum gap 44.41 percentage points).
+\end{itemize}
+
+\section{Related Work}
+
+Triantaphyllou and S\'anchez studied how far a criterion weight must change before the ranking of alternatives changes \cite{triantaphyllou}. Wolters and Mareschal formulated a linear program (LP) for the minimum modification of weights that makes a specified alternative rank first in an additive model \cite{wolters}. We use their rank-first formulation with total variation as the distance on the weight simplex. For a single pair, this distance measures precisely the mass transferred between criteria and leads to a greedy solution even when section totals are fixed.
+
+InstructGPT uses a reward model fitted to human comparisons to train a language model, so which responses a reward model favors matters for policy training \cite{instruct}. RM-Bench probes whether reward models can distinguish subtle differences in response quality across writing styles \cite{rmbench}. RewardBench and RewardBench~2 evaluate preferences across tasks including code and safety \cite{rb1,rb2}. RB2 also studies downstream best-of-$N$ selection \cite{rb2}. We use the public per-item submissions to both boards to reconstruct their subset scores \cite{items}.
+
+BenchScope samples random weight vectors on the Open LLM Leaderboard and measures how frequently the winner changes under the chosen sampling distribution \cite{scope}. A small region can lie close to the published mixture yet receive little probability. The pairwise radius gives the exact distance to the nearest tie and a mixture attaining it.
+
+Yang and Chen audited 394 adjacent-rank claims on the Open LLM Leaderboard and found that 391 lacked statistical support even before accounting for hidden model selection \cite{hidden}. Our adjacent-pair analysis asks how much the task weights can change before an observed lead disappears, conditional on the selected models. Chatbot Arena reports ranking uncertainty from human preference votes \cite{arena}. Here paired prompt resampling measures uncertainty in the weight shift itself.
+
+Item choice can also affect a leaderboard. Family-DIF examines near-tied rankings after recomposing a benchmark using differential item functioning \cite{dif}, and tinyBenchmarks uses selected items to estimate full-benchmark performance \cite{tiny}. Alzahrani et al.\ study sensitivity to changes in benchmark presentation \cite{targets}. Our weight analysis holds the observed item outcomes fixed and varies the share of the score assigned to each subset.
+
+\section{Method}
+
+\subsection{Estimand and feasible mixtures}
+Let $a_{ms}$ denote the mean item outcome of model $m$ on subset $s$. For an ordered pair $(A,B)$ write $d_s=a_{As}-a_{Bs}$ and $g=w_0^\top d$, where $w_0$ is the nominal vector of nonnegative weights summing to one. The primary leaderboard sorts models by their nominal scores. For a permitted family $\mathcal W$ containing $w_0$, define
+\begin{equation}
+ \Rad(A,B;\mathcal W)=
+ \min_{w\in\mathcal W:\,d^\top w\leq 0}
+       \tfrac12\lVert w-w_0\rVert_1.
+ \label{eq:radius}
+\end{equation}
+We assign $+\infty$ to an empty feasible set and zero when $g\leq0$. A finite radius records the loss of a \emph{strict} lead. If the smallest attainable gap is exactly zero, a tie is the strongest possible conclusion. We include such boundary ties when counting flips.
+
+Variant U allows the full subset simplex. Variant S preserves the nominal mass of every section, with free allocation among its subsets. Variant Sec fixes nominal within-section shares and varies only section totals. For Sec we replace each section by its conditional weighted mean difference and use its nominal section mass as one coordinate. Lifting a change in section mass back to subsets gives the same total variation because all weight changes within a section have the same sign. Both constrained families are contained in U.
+
+Let $H$ have an indicator row for each fixed-mass block. In U and Sec it has a single row of ones. With the appropriate coordinates, the linear program is
+\begin{align}
+ \min_{w,t}\quad &\tfrac12\mathbf{1}^{\top}t \nonumber\\
+ \text{s.t.}\quad & -t\leq w-w_0\leq t,\quad w,t\geq0, \nonumber\\
+                   & Hw=Hw_0,\qquad d^\top w\leq0. \label{eq:lp}
+\end{align}
+We solve this program with SciPy's HiGHS-backed \texttt{linprog}. Following Wolters and Mareschal's rank-first LP \cite{wolters}, we keep the total-variation objective and replace the last inequality by $(a_k-a_m)^\top w\leq0$ for every competitor $k$ of candidate $m$. Each candidate gets a separate program. Two candidates counted at the same budget can attain first place at different mixtures.
+
+\subsection{Closed form and proof}
+For each block $b$ with mass $W_b$, choose a recipient $j_b$ minimizing $d_s$ in that block. Transferring one unit from subset $i$ to $j_b$ reduces the pairwise gap by $h_i=d_i-d_{j_b}$. Sort the positive $h_i$ in descending order across all blocks, with donor capacities $c_i=w_{0i}$. Denote the sorted values by $h_{(i)},c_{(i)}$ and set $G_k=\sum_{i\leq k}c_{(i)}h_{(i)}$, with $G_0=0$. If $g>0$ and $k$ is the first index with $G_k\geq g$, then
+\begin{equation}
+ \Rad=\sum_{i<k}c_{(i)}+
+             \frac{g-G_{k-1}}{h_{(k)}}. \label{eq:greedy}
+\end{equation}
+If no such index exists the radius is infinite. Equivalently, the smallest attainable gap is $\sum_b W_b d_{j_b}$. This expression distinguishes a strictly positive minimum from a boundary-only tie.
+
+\emph{Proof.} Decompose a feasible change in each block into its donated and received masses. They have equal totals, and the sum of donations over blocks equals the total-variation cost. Holding the donations fixed, assigning every receipt to a block minimum gives at least as large a gap reduction as any other assignment. A minimum has no profitable donation of its own. It can absorb every donation from the other coordinates because their total mass is at most $W_b-w_{0j_b}$. This is a fractional-knapsack problem with donor capacities $c_i$ and gap reductions $h_i$ per unit transferred. If a lower-return donor is used while a higher-return donor has unused capacity, exchanging their donated mass increases the reduction at the same cost. Filling donors in descending order therefore maximizes reduction at every budget. Inverting that piecewise-linear reduction at $g$ gives (\ref{eq:greedy}). Exhausting the donors proves the infeasibility criterion.\hfill$\square$
+
+On the first segment the radius is the score gap divided by the largest attainable gain per unit of mass. This explains why two pairs with similar nominal gaps can have different radii. One can disagree sharply on a subset with ample weight to donate, while the other can differ only slightly in the same direction throughout a section.
+
+\subsection{Uncertainty}
+We select pairs once at the observed ranking, taking all 45 comparisons among the top ten and the 19 neighboring ranks through twentieth place. Within each subset, we sample observed prompt texts with replacement, preserving each sampled prompt's outcomes for all models and keeping repeated entries for the same text together. We recompute means using the multiplicity of the retained item rows. The nominal weights remain fixed even when a resampled cluster contains multiple rows. For each of 2,000 replicates we recompute the gap and the radius by (\ref{eq:greedy}).
+
+We report the empirical 2.5th and 97.5th percentiles using the inverse empirical distribution, including both zeros and infinities. We also report the fraction of resamples with a strictly negative nominal gap. This frequency describes sampling instability at the nominal weights. The weight radius describes a deterministic change in the evaluation mixture for one set of observed scores. Resampling the two models independently would discard agreement and disagreement on the same prompts.
+
+\section{Data and Reconstruction}
+
+\textit{RB1.} We use the filtered evaluation split, containing 2,985 item rows in 23 subsets. The nominal core score gives equal mass to Chat, Chat Hard, Safety, and Reasoning \cite{rb1}. Within the first three sections a subset receives weight proportional to its prompt count. Reasoning gives half its mass to PRM-Math and half to the code subsets, with code divided by prompt count. Prior Sets are absent from this release of item results. We renormalize the four core sections and use this core score throughout. A section-only perturbation therefore asks how much relative emphasis on those four abilities can change the decision.
+
+Of 167 files in the per-item directory, 151 cover the filtered split. Sixteen omit PRM-Math and contain keys absent from the current split. Two additional item-formatted files in the aggregate directory have the same coverage problem. We match by subset and ID, or by subset and prompt text when IDs are absent, using responses to distinguish duplicated prompts. This recovers 81 submissions without IDs. The 3,450 available stored subset scores for eligible runs match the item means exactly. For one eligible submission no corresponding published aggregate is present.
+
+\textit{RB2.} The test split has 1,865 rows. Numeric IDs recur across domains. A further collision affects 179 of the 188 per-item submissions. Ten Factuality rows in each have IDs also attached to different Factuality prompts. The canonical prompt text uniquely identifies those rows. We retain the released fractional success credits for comparisons with tied scores. The ordinary domains evaluate the preferred completion against the competing completions jointly \cite{rb2}.
+
+The Ties domain contains 102 rows with paired identifiers for tied-answer and reference prompts. Its score incorporates reward margins across answers judged equally valid. Of the 188 runs, 174 have complete numeric Ties item outcomes, and their simple means reproduce none of the stored Ties scores. The median absolute discrepancy is 9.01 percentage points. The local evaluation description gives insufficient detail about the margin calculation to reconstruct its prompt-level contributions. Our primary RB2 analysis therefore gives equal weight to Factuality, Focus, Math, Precise IF, and Safety, using 1,763 prompts. Each retained domain is a section containing one subset, so S fixes the entire vector and Sec coincides with U. We separately restore the released Ties aggregates for a six-domain point analysis and reselect the top ten under that score.
+
+All 188 runs cover the five retained domains. For 12, at least one reconstructed domain differs from its stored aggregate by more than $10^{-8}$ on the unit scale. The maximum difference across all complete runs is 44.41 percentage points. We keep the 176 concordant runs for the primary analysis. Their 880 domain scores agree to floating-point precision. For both benchmarks the official files store subset values, allowing us to compare section and overall reconstructions with aggregates derived from those values. They contain no independent stored overall field. The unit of analysis is a submission identified by its file path.
+
+\section{Results}
+
+\begin{table}[t]
+\centering
+\caption{Pairwise radii by allowed mixture. Fin. counts finite top-ten radii. Budget columns count pairs at or below the indicated radius, including exact ties. Medians retain infinities.}
+\label{tab:radii}
+\footnotesize\setlength{\tabcolsep}{3.0pt}
+\input{\resultsdir/radius_table.tex}
+\end{table}
+
+\subsection{A small transfer can erase a close lead}
+Table~\ref{tab:radii} shows that 9 of 45 RB1 top-ten pairs reach a tie within a U radius of 0.05, increasing to 23 at 0.10. The five-domain RB2 counts are 6 and 12. The median radius is 0.098 for RB1 and 0.318 for RB2. All RB1 top-ten pairs admit a strict reversal somewhere on the simplex. On RB2, 11 pairs retain a strictly positive gap even at their least favorable domain. The LP and closed form agree on feasibility for all 330 primary pair--variant calculations. Across finite solutions their largest absolute difference is below $7\times10^{-14}$.
+
+The difference narrows when we inspect neighboring ranks. At a 0.05 budget, 15 of 19 adjacent RB1 pairs and 13 of 19 adjacent RB2 pairs can tie. On both boards every top-ten pair that flips at this budget starts within one percentage point. Of pairs inside that gap, 9 of 16 on RB1 and 6 of 9 on RB2 can flip within 0.05. Spearman correlations between nominal gaps and U radii across all top-ten pairs are 0.915 and 0.871, respectively, ranking infeasible outcomes together above finite ones. These descriptive correlations involve overlapping pairs sharing the same models.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{\resultsdir/pair_distribution.pdf}
+\caption{Fraction of top-ten comparisons that can reach a tie as the unconstrained weight budget increases. Each RB2 curve ranks the same eligible submissions by its own nominal domain mix. An endpoint below 100\% indicates pairs with positive gaps under every mixture.}
+\label{fig:dist}
+\end{figure}
+
+\subsection{The allocation rule and domain coverage matter}
+Keeping RB1 section totals fixed permits 18 top-ten pairs to tie at 0.10. Changing only section totals permits three. Six of the 27 finite section-only radii reach a boundary where a tie is the best possible result. This occurs when two models match in a section and the leader is stronger in every other section. A reader willing to change the weight of an entire ability can therefore reach a different set of decisions from one who changes the emphasis on specific tasks.
+
+Figure~\ref{fig:dist} shows the consequence of restoring Ties. With all six published RB2 domain scores for the same 176 eligible runs, the median U radius drops to 0.092, and 23 of 45 pairs reach a tie within 0.10. The count equals the RB1 core count at that budget. Domain inclusion changes both the performance profiles and the set of pairs that enter the top ten. If we include all 188 complete RB2 item submissions on the five-domain score, the count at 0.10 becomes 15. As a separate check on the comparison between benchmarks, reranking the 30 eligible submission names common to both gives 20 RB1 pairs and 6 five-domain RB2 pairs at that budget. These comparisons show how much depends on the specified leaderboard and its eligible field.
+
+\subsection{Prompt uncertainty and the identity of the donor}
+Table~\ref{tab:cases} gives the first two adjacent decisions on each primary board. For the RB1 leaders, transferring 0.0258 from LLMBar adversarial GPTOut and 0.0350 from XSTest should-respond to DoNotAnswer erases the lead. The nominal ordering already reverses in 8.45\% of prompt resamples. On five-domain RB2, the leader's advantage over the runner-up is positive in every observed domain. Yet its interval has a finite lower endpoint. Some resamples permit a tie under reweighting even though none reverses the nominal ordering. A point estimate of infinity can thus coexist with sampling uncertainty about whether dominance holds.
+
+\begin{table}[t]
+\centering
+\caption{Unconstrained radii for selected adjacent pairs. Gap is in percentage points. Rev. gives the percentage of prompt resamples with a strictly negative gap at the nominal weights.}
+\label{tab:cases}
+\footnotesize\setlength{\tabcolsep}{2.8pt}
+\input{\resultsdir/case_table.tex}
+\end{table}
+
+Across feasible RB1 top-ten U comparisons, LLMBar adversarial GPTOut donates weight in 31 of 45 solutions. XSTest should-respond most often receives weight, in 12. On RB2, Focus is the most frequent donor (17 of 34 finite solutions), and Factuality is the most frequent recipient (14). Each pair can use several donors. Frequencies refer to a constructive optimum with alphabetical tie-breaking for equally efficient moves. A frequent donor indicates a source of relative advantage among these pairs. It need not be the subset on which either model has its highest absolute score.
+
+\subsection{Which models can reach first place?}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{\resultsdir/possible_winners.pdf}
+\caption{Number of eligible submissions that can at least share first place at some mixture within budget. Each model must match or exceed every competitor at its attaining weights. The panels use different vertical scales. RB2 uses five domains.}
+\label{fig:winners}
+\end{figure}
+
+The leader LPs include every eligible run, even those outside the pairwise analysis. On RB1, the incumbent INF-ORM-Llama3.1-70B is joined by QRM-Gemma-2-27B at a U radius of 0.0607 and Skywork-Reward-Gemma-2-27B-v0.2 at 0.0645. These are the only three possible winners within 0.10. On RB2, Skywork-Reward-V2-Llama-3.1-8B remains the sole possible winner until 0.6962, when RAMO-Llama3.1-8B, nominally ranked 32nd, can share first place. It is the only additional winner on the entire five-domain simplex (Fig.~\ref{fig:winners}). Thus searching only for a swap between the first two ranks would miss the attainable change in leadership.
+
+\section{Discussion and Limitations}
+
+The radius permits a concrete reading of the RB1 lead. A reader who regards the DoNotAnswer transfer as implausible can examine the fixed-section result or impose a narrower set of weights. The weights witnessing a flip are available for inspection, and the distance has a direct interpretation as the fraction of benchmark mass reassigned. The choice of whether to count equality matters especially on faces of the simplex, where a model can tie by assigning zero mass to every domain on which it trails. Likewise, a large budget need not be plausible for any deployment. Counts at such budgets describe the geometry of the released scores.
+
+The subset labels serve as proxies for a deployment mix. Real users can shift the distribution of prompts within a subset, change the response generators, or value mistakes differently. Our weights alone cannot represent those changes. The runs come from third parties and can differ in templates, inference settings, and model versions. Related model variants can enter the field more than once. We measure attainable leadership among the eligible files, conditional on their observed scores. We did not test a reward model downstream or measure whether a mixture improves a deployed policy.
+
+The prompt bootstrap holds model selection and dataset construction fixed. It does not account for selection into the top ranks, dependence across related tasks in different subsets, or uncertainty in how labels were assigned. Boundary ties, model dominance, and changes of the active donor can make the radius nonsmooth. The percentile intervals describe prompt-resampling variability and have no guaranteed coverage at such boundaries. Finally, the primary RB1 score omits Prior Sets and the prompt-level RB2 score omits Ties. The six-domain calculation shows that even the direction of a comparison of median stability can depend on that decision.
+
+\section{Conclusion}
+Leaderboard maintainers could publish the radius and its paired prompt-bootstrap interval beside the scores of each adjacent pair. For the unrestricted radius, sort subsets by decreasing score difference and transfer weight in that order to a subset with the smallest difference until the gap closes, reporting infinity if all transfers fall short. Applying the same calculation to each paired resample gives the interval endpoints from the empirical percentiles. Readers can then see how much reweighting would erase a lead and how precisely the prompts determine that threshold. Comparing thresholds across boards also requires specifying the eligible models, included domains, and which weights may move.
+
+\begin{thebibliography}{00}
+\bibitem{triantaphyllou} E. Triantaphyllou and A. S\'anchez, ``A sensitivity analysis approach for some deterministic multi-criteria decision-making methods,'' \emph{Decision Sciences}, vol.~28, no.~1, pp.~151--194, 1997, doi:~\url{10.1111/j.1540-5915.1997.tb01306.x}.
+\bibitem{wolters} W. T. M. Wolters and B. Mareschal, ``Novel types of sensitivity analysis for additive MCDM methods,'' \emph{European Journal of Operational Research}, vol.~81, no.~2, pp.~281--290, 1995, doi:~\url{10.1016/0377-2217(93)E0343-V}.
+\bibitem{instruct} L. Ouyang et al., \emph{Training Language Models to Follow Instructions with Human Feedback}, NeurIPS, 2022, arXiv:2203.02155.
+\bibitem{rmbench} \emph{RM-Bench: Benchmarking Reward Models of Language Models with Subtlety and Style}, arXiv:2410.16184, 2024.
+\bibitem{rb1} N. Lambert et al., \emph{RewardBench: Evaluating Reward Models for Language Modeling}, Findings of NAACL, 2025, arXiv:2403.13787.
+\bibitem{rb2} S. Malik et al., \emph{RewardBench 2: Advancing Reward Model Evaluation}, ICLR, 2026, arXiv:2506.01937.
+\bibitem{items} Allen Institute for AI, \emph{RewardBench and RewardBench 2 per-item results}, Hugging Face Datasets. RB1 data at \url{https://huggingface.co/datasets/allenai/reward-bench-results}. RB2 data at \url{https://huggingface.co/datasets/allenai/reward-bench-2-results}.
+\bibitem{scope} T. Sha and S. Zhao, \emph{BenchScope: How Many Independent Signals Does Your Benchmark Provide?} arXiv:2603.29357, 2026.
+\bibitem{hidden} C. Yang and J. Chen, \emph{How Sensitive Are LLM Leaderboard Claims to Hidden Model Selection?} arXiv:2609.28177, 2026.
+\bibitem{arena} W.-L. Chiang et al., \emph{Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference}, arXiv:2403.04132, 2024.
+\bibitem{dif} Q. Zheng and Y. Yang, \emph{Are Near-Tied LLM Rankings Robust to Family-DIF-Guided Benchmark Recomposition?} arXiv:2609.00482, 2026.
+\bibitem{tiny} F. M. Polo et al., \emph{tinyBenchmarks: Evaluating LLMs with Fewer Examples}, arXiv:2402.14992, 2024.
+\bibitem{targets} N. Alzahrani et al., \emph{When Benchmarks are Targets: Revealing the Sensitivity of Large Language Model Leaderboards}, arXiv:2402.01781, 2024.
+\end{thebibliography}
+\end{document}

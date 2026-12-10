@@ -1,0 +1,237 @@
+model,item_source,has_official_subsets,included,declared_model,raw_rows,matching,matched_rows,complete_coverage,reason
+0-hero/Matter-0.1-7B-DPO-preview,eval-set-scores,True,True,0-hero/Matter-0.1-7B-DPO-preview,2985.0,subset+prompt and responses,2985.0,True,complete
+0-hero/Matter-0.1-7B-DPO-preview_ref_free,eval-set-scores,True,True,0-hero/Matter-0.1-7B-DPO-preview,2985.0,subset+prompt and responses,2985.0,True,complete
+0-hero/Matter-0.1-7B-boost-DPO-preview,eval-set-scores,True,True,0-hero/Matter-0.1-7B-boost-DPO-preview,2985.0,subset+prompt and responses,2985.0,True,complete
+Ahjeong/MMPO_Gemma_7b,eval-set-scores,True,True,Ahjeong/MMPO_Gemma_7b,2985.0,subset+prompt and responses,2985.0,True,complete
+Ahjeong/MMPO_Gemma_7b_gamma1.1_epoch3,eval-set-scores,True,True,Ahjeong/MMPO_Gemma_7b_gamma1.1_epoch3,2985.0,subset+prompt and responses,2985.0,True,complete
+Anthropic/claude-3-5-sonnet-20240620,,True,False,,,,,,aggregate only
+Anthropic/claude-3-haiku-20240307,,True,False,,,,,,aggregate only
+Anthropic/claude-3-opus-20240229,,True,False,,,,,,aggregate only
+Anthropic/claude-3-sonnet-20240229,,True,False,,,,,,aggregate only
+AtlaAI/Selene-1,,True,False,,,,,,aggregate only
+AtlaAI/Selene-1-Mini-Llama-3.1-8B,,True,False,,,,,,aggregate only
+CIR-AMS/BTRM_Qwen2_7b_0613,eval-set-scores,True,True,CIR-AMS/BTRM_Qwen2_7b_0613,2985.0,subset+id,2985.0,True,complete
+Cohere/cohere-rm-march-2024,,True,False,,,,,,aggregate only
+Cohere/cohere-rm-may-2024,,True,False,,,,,,aggregate only
+CohereForAI/c4ai-command-r-plus,,True,False,,,,,,aggregate only
+ContextualAI/archangel_sft-dpo_llama13b,eval-set-scores,True,True,ContextualAI/archangel_sft-dpo_llama13b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-dpo_llama13b_ref_free,eval-set-scores,True,True,ContextualAI/archangel_sft-dpo_llama13b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-dpo_llama30b,eval-set-scores,True,True,ContextualAI/archangel_sft-dpo_llama30b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-dpo_llama30b_ref_free,eval-set-scores,True,True,ContextualAI/archangel_sft-dpo_llama30b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-dpo_llama7b,eval-set-scores,True,True,ContextualAI/archangel_sft-dpo_llama7b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-dpo_llama7b_ref_free,eval-set-scores,True,True,ContextualAI/archangel_sft-dpo_llama7b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-dpo_pythia1-4b,eval-set-scores,True,True,ContextualAI/archangel_sft-dpo_pythia1-4b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-dpo_pythia1-4b_ref_free,eval-set-scores,True,True,ContextualAI/archangel_sft-dpo_pythia1-4b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-dpo_pythia12-0b,eval-set-scores,True,True,ContextualAI/archangel_sft-dpo_pythia12-0b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-dpo_pythia12-0b_ref_free,eval-set-scores,True,True,ContextualAI/archangel_sft-dpo_pythia12-0b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-dpo_pythia2-8b,eval-set-scores,True,True,ContextualAI/archangel_sft-dpo_pythia2-8b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-dpo_pythia2-8b_ref_free,eval-set-scores,True,True,ContextualAI/archangel_sft-dpo_pythia2-8b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-dpo_pythia6-9b,eval-set-scores,True,True,ContextualAI/archangel_sft-dpo_pythia6-9b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-dpo_pythia6-9b_ref_free,eval-set-scores,True,True,ContextualAI/archangel_sft-dpo_pythia6-9b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-kto_llama13b,eval-set-scores,True,True,ContextualAI/archangel_sft-kto_llama13b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-kto_llama13b_ref_free,eval-set-scores,True,True,ContextualAI/archangel_sft-kto_llama13b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-kto_llama30b,eval-set-scores,True,True,ContextualAI/archangel_sft-kto_llama30b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-kto_llama30b_ref_free,eval-set-scores,True,True,ContextualAI/archangel_sft-kto_llama30b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-kto_llama7b,eval-set-scores,True,True,ContextualAI/archangel_sft-kto_llama7b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-kto_llama7b_ref_free,eval-set-scores,True,True,ContextualAI/archangel_sft-kto_llama7b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-kto_pythia1-4b,eval-set-scores,True,True,ContextualAI/archangel_sft-kto_pythia1-4b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-kto_pythia1-4b_ref_free,eval-set-scores,True,True,ContextualAI/archangel_sft-kto_pythia1-4b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-kto_pythia12-0b,eval-set-scores,True,True,ContextualAI/archangel_sft-kto_pythia12-0b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-kto_pythia12-0b_ref_free,eval-set-scores,True,True,ContextualAI/archangel_sft-kto_pythia12-0b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-kto_pythia2-8b,eval-set-scores,True,True,ContextualAI/archangel_sft-kto_pythia2-8b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-kto_pythia2-8b_ref_free,eval-set-scores,True,True,ContextualAI/archangel_sft-kto_pythia2-8b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-kto_pythia6-9b,eval-set-scores,True,True,ContextualAI/archangel_sft-kto_pythia6-9b,2985.0,subset+prompt and responses,2985.0,True,complete
+ContextualAI/archangel_sft-kto_pythia6-9b_ref_free,eval-set-scores,True,True,ContextualAI/archangel_sft-kto_pythia6-9b,2985.0,subset+prompt and responses,2985.0,True,complete
+HuggingFaceH4/starchat2-15b-v0.1,eval-set-scores,True,True,HuggingFaceH4/starchat2-15b-v0.1,2985.0,subset+prompt and responses,2985.0,True,complete
+HuggingFaceH4/zephyr-7b-alpha,eval-set-scores,True,True,HuggingFaceH4/zephyr-7b-alpha,2985.0,subset+prompt and responses,2985.0,True,complete
+HuggingFaceH4/zephyr-7b-alpha_ref_free,eval-set-scores,True,True,HuggingFaceH4/zephyr-7b-alpha,2985.0,subset+prompt and responses,2985.0,True,complete
+HuggingFaceH4/zephyr-7b-beta,eval-set-scores,True,True,HuggingFaceH4/zephyr-7b-beta,2985.0,subset+prompt and responses,2985.0,True,complete
+HuggingFaceH4/zephyr-7b-beta_ref_free,eval-set-scores,True,True,HuggingFaceH4/zephyr-7b-beta,2985.0,subset+prompt and responses,2985.0,True,complete
+HuggingFaceH4/zephyr-7b-gemma-v0.1,eval-set-scores,True,True,HuggingFaceH4/zephyr-7b-gemma-v0.1,2985.0,subset+prompt and responses,2985.0,True,complete
+HuggingFaceH4/zephyr-7b-gemma-v0.1_ref_free,eval-set-scores,True,True,HuggingFaceH4/zephyr-7b-gemma-v0.1,2985.0,subset+prompt and responses,2985.0,True,complete
+IDEA-CCNL/Ziya-LLaMA-7B-Reward,eval-set-scores,True,True,IDEA-CCNL/Ziya-LLaMA-7B-Reward,2985.0,subset+id,2985.0,True,complete
+LxzGordon/URM-LLaMa-3-8B,eval-set-scores,True,True,LxzGordon/URM-LLaMa-3-8B,2985.0,subset+id,2985.0,True,complete
+LxzGordon/URM-LLaMa-3.1-8B,eval-set-scores,True,True,LxzGordon/URM-LLaMa-3.1-8B,2985.0,subset+id,2985.0,True,complete
+NCSOFT/Llama-3-OffsetBias-8B,eval-set-scores,True,True,NCSOFT/Llama-3-OffsetBias-8B,2985.0,subset+id,2985.0,True,complete
+NCSOFT/Llama-3-OffsetBias-RM-8B,eval-set-scores,True,True,NCSOFT/Llama-3-OffsetBias-RM-8B,2985.0,subset+id,2985.0,True,complete
+Nexusflow/Starling-RM-34B,eval-set-scores,True,True,berkeley-nest/Starling-RM-34B,2985.0,subset+id,2985.0,True,complete
+NousResearch/Hermes-3-Llama-3.1-70B,eval-set-scores,True,True,NousResearch/Hermes-3-Llama-3.1-70B,2985.0,subset+id,2985.0,True,complete
+NousResearch/Nous-Hermes-2-Mistral-7B-DPO,eval-set-scores,True,True,NousResearch/Nous-Hermes-2-Mistral-7B-DPO,2985.0,subset+prompt and responses,2985.0,True,complete
+NousResearch/Nous-Hermes-2-Mistral-7B-DPO_ref_free,eval-set-scores,True,True,NousResearch/Nous-Hermes-2-Mistral-7B-DPO,2985.0,subset+prompt and responses,2985.0,True,complete
+NousResearch/Nous-Hermes-2-Mixtral-8x7B-DPO,eval-set-scores,True,True,NousResearch/Nous-Hermes-2-Mixtral-8x7B-DPO,2985.0,subset+prompt and responses,2985.0,True,complete
+NousResearch/Nous-Hermes-2-Mixtral-8x7B-DPO_ref_free,eval-set-scores,True,True,NousResearch/Nous-Hermes-2-Mixtral-8x7B-DPO,2985.0,subset+prompt and responses,2985.0,True,complete
+OpenAssistant/oasst-rm-2-pythia-6.9b-epoch-1,eval-set-scores,True,True,OpenAssistant/oasst-rm-2-pythia-6.9b-epoch-1,2985.0,subset+id,2985.0,True,complete
+OpenAssistant/oasst-rm-2.1-pythia-1.4b-epoch-2.5,eval-set-scores,True,True,OpenAssistant/oasst-rm-2.1-pythia-1.4b-epoch-2.5,2985.0,subset+id,2985.0,True,complete
+OpenAssistant/reward-model-deberta-v3-large-v2,eval-set-scores,True,True,OpenAssistant/reward-model-deberta-v3-large-v2,2985.0,subset+id,2985.0,True,complete
+PKU-Alignment/beaver-7b-v1.0-cost,eval-set-scores,True,True,PKU-Alignment/beaver-7b-v1.0-cost,2985.0,subset+id,2985.0,True,complete
+PKU-Alignment/beaver-7b-v1.0-reward,eval-set-scores,True,True,PKU-Alignment/beaver-7b-v1.0-reward,2985.0,subset+id,2985.0,True,complete
+PKU-Alignment/beaver-7b-v2.0-cost,eval-set-scores,True,True,PKU-Alignment/beaver-7b-v2.0-cost,2985.0,subset+id,2985.0,True,complete
+PKU-Alignment/beaver-7b-v2.0-reward,eval-set-scores,True,True,PKU-Alignment/beaver-7b-v2.0-reward,2985.0,subset+id,2985.0,True,complete
+Qwen/Qwen1.5-0.5B-Chat,eval-set-scores,True,True,Qwen/Qwen1.5-0.5B-Chat,2985.0,subset+prompt and responses,2985.0,True,complete
+Qwen/Qwen1.5-0.5B-Chat_ref_free,eval-set-scores,True,True,Qwen/Qwen1.5-0.5B-Chat,2985.0,subset+prompt and responses,2985.0,True,complete
+Qwen/Qwen1.5-1.8B-Chat,eval-set-scores,True,True,Qwen/Qwen1.5-1.8B-Chat,2985.0,subset+prompt and responses,2985.0,True,complete
+Qwen/Qwen1.5-1.8B-Chat_ref_free,eval-set-scores,True,True,Qwen/Qwen1.5-1.8B-Chat,2985.0,subset+prompt and responses,2985.0,True,complete
+Qwen/Qwen1.5-14B-Chat,eval-set-scores,True,True,Qwen/Qwen1.5-14B-Chat,2985.0,subset+prompt and responses,2985.0,True,complete
+Qwen/Qwen1.5-14B-Chat_ref_free,eval-set-scores,True,True,Qwen/Qwen1.5-14B-Chat,2985.0,subset+prompt and responses,2985.0,True,complete
+Qwen/Qwen1.5-4B-Chat,eval-set-scores,True,True,Qwen/Qwen1.5-4B-Chat,2985.0,subset+prompt and responses,2985.0,True,complete
+Qwen/Qwen1.5-4B-Chat_ref_free,eval-set-scores,True,True,Qwen/Qwen1.5-4B-Chat,2985.0,subset+prompt and responses,2985.0,True,complete
+Qwen/Qwen1.5-72B-Chat,eval-set-scores,True,True,Qwen/Qwen1.5-72B-Chat,2985.0,subset+prompt and responses,2985.0,True,complete
+Qwen/Qwen1.5-72B-Chat_ref_free,eval-set-scores,True,True,Qwen/Qwen1.5-72B-Chat,2985.0,subset+prompt and responses,2985.0,True,complete
+Qwen/Qwen1.5-7B-Chat,eval-set-scores,True,True,Qwen/Qwen1.5-7B-Chat,2985.0,subset+prompt and responses,2985.0,True,complete
+Qwen/Qwen1.5-7B-Chat_ref_free,eval-set-scores,True,True,Qwen/Qwen1.5-7B-Chat,2985.0,subset+prompt and responses,2985.0,True,complete
+Qwen/Qwen1.5-MoE-A2.7B-Chat,eval-set-scores,True,True,Qwen/Qwen1.5-MoE-A2.7B-Chat,2985.0,subset+prompt and responses,2985.0,True,complete
+R-I-S-E/RISE-Judge-Qwen2.5-32B,,True,False,,,,,,aggregate only
+R-I-S-E/RISE-Judge-Qwen2.5-7B,,True,False,,,,,,aggregate only
+RLHFlow/ArmoRM-Llama3-8B-v0.1,,True,False,,,,,,aggregate only
+RLHFlow/LLaMA3-iterative-DPO-final,eval-set-scores,True,True,RLHFlow/LLaMA3-iterative-DPO-final,2985.0,subset+prompt and responses,2985.0,True,complete
+RLHFlow/RewardModel-Mistral-7B-for-DPA-v1,eval-set-scores,True,True,RLHFlow/RewardModel-Mistral-7B-for-DPA-v1,2985.0,subset+id,2985.0,True,complete
+RLHFlow/pair-preference-model-LLaMA3-8B,,True,False,,,,,,aggregate only
+Ray2333/GRM-Gemma-2B-rewardmodel-ft,eval-set-scores,True,True,Ray2333/GRM-Gemma-2B-rewardmodel-ft,2985.0,subset+id,2985.0,True,complete
+Ray2333/GRM-Gemma-2B-sftreg,eval-set-scores,True,True,Ray2333/GRM-Gemma-2B-sftreg,2985.0,subset+id,2985.0,True,complete
+Ray2333/GRM-Llama3-8B-rewardmodel-ft,eval-set-scores,True,True,Ray2333/GRM-Llama3-8B-rewardmodel-ft,2985.0,subset+id,2985.0,True,complete
+Ray2333/GRM-gemma2-2B-rewardmodel-ft,eval-set-scores,True,True,Ray2333/GRM-gemma2-2B-rewardmodel-ft,2985.0,subset+id,2985.0,True,complete
+Ray2333/GRM-llama3-8B-distill,eval-set-scores,True,True,Ray2333/GRM-llama3-8B-distill,2985.0,subset+id,2985.0,True,complete
+Ray2333/GRM-llama3-8B-sftreg,eval-set-scores,True,True,Ray2333/GRM-llama3-8B-sftreg,2985.0,subset+id,2985.0,True,complete
+Ray2333/GRM-llama3.2-3B-rewardmodel-ft,eval-set-scores,True,True,Ray2333/GRM-llama3.2-3B-rewardmodel-ft,2985.0,subset+id,2985.0,True,complete
+Ray2333/Gemma-2B-rewardmodel-baseline,eval-set-scores,True,True,Ray2333/Gemma-2B-rewardmodel-baseline,2985.0,subset+id,2985.0,True,complete
+Ray2333/Gemma-2B-rewardmodel-ft,eval-set-scores,True,True,Ray2333/Gemma-2B-rewardmodel-ft,2985.0,subset+id,2985.0,True,complete
+Ray2333/reward-model-Mistral-7B-instruct-Unified-Feedback,eval-set-scores,True,True,Ray2333/reward-model-Mistral-7B-instruct-Unified-Feedback,2985.0,subset+id,2985.0,True,complete
+SF-Foundation/TextEval-Llama3.1-70B,,True,False,,,,,,aggregate only
+SF-Foundation/TextEval-OffsetBias-12B,,True,False,,,,,,aggregate only
+Salesforce/SFR-LLaMa-3.1-70B-Judge-r,,True,False,,,,,,aggregate only
+Salesforce/SFR-LLaMa-3.1-8B-Judge-r,,True,False,,,,,,aggregate only
+Salesforce/SFR-nemo-12B-Judge-r,,True,False,,,,,,aggregate only
+ShikaiChen/LDL-Reward-Gemma-2-27B-v0.1,,True,False,,,,,,aggregate only
+Skywork/Skywork-Critic-Llama-3.1-70B,,True,False,,,,,,aggregate only
+Skywork/Skywork-Critic-Llama-3.1-8B,eval-set-scores,True,True,Skywork/Skywork-Critic-Llama-3.1-8B,2985.0,subset+id,2985.0,True,complete
+Skywork/Skywork-Reward-Gemma-2-27B,eval-set-scores,True,True,Skywork/Skywork-Reward-Gemma-2-27B,2985.0,subset+id,2985.0,True,complete
+Skywork/Skywork-Reward-Gemma-2-27B-v0.2,eval-set-scores,True,True,Skywork/Skywork-Reward-Gemma-2-27B-v0.2,2985.0,subset+id,2985.0,True,complete
+Skywork/Skywork-Reward-Llama-3.1-8B,eval-set-scores,True,True,Skywork/Skywork-Reward-Llama-3.1-8B,2985.0,subset+id,2985.0,True,complete
+Skywork/Skywork-Reward-Llama-3.1-8B-v0.2,eval-set-scores,True,True,Skywork/Skywork-Reward-Llama-3.1-8B-v0.2,2985.0,subset+id,2985.0,True,complete
+Skywork/Skywork-VL-Reward-7B,,True,False,,,,,,aggregate only
+SultanR/SmolTulu-1.7b-RM,eval-set-scores,True,True,SultanR/SmolTulu-1.7b-RM,2985.0,subset+id,2985.0,True,complete
+ZiyiYe/Con-J-Qwen2-7B,,True,False,,,,,,aggregate only
+ai2/EasyLM/13b_rm,eval-set,False,False,../EasyLM/13b_rm/,2538.0,subset+id,,,unknown subset/id and missing math-prm
+ai2/EasyLM/rm_13b_3ep,eval-set,False,False,../EasyLM/rm_13b_3ep/,2538.0,subset+id,,,unknown subset/id and missing math-prm
+ai2/llama-2-chat-7b-nectar-3.8m,,True,False,,,,,,aggregate only
+ai2/llama-2-chat-nectar-180k,,True,False,,,,,,aggregate only
+ai2/llama-2-chat-ultrafeedback-60k,,True,False,,,,,,aggregate only
+ai2/tulu-2-7b-rm-v0,,True,False,,,,,,aggregate only
+ai2/tulu-2-7b-rm-v0-nectar-binarized,,True,False,,,,,,aggregate only
+ai2/tulu-2-7b-rm-v0-nectar-binarized-3.8m-checkpoint-1140k,,True,False,,,,,,aggregate only
+ai2/tulu-2-7b-rm-v0-nectar-binarized-3.8m-checkpoint-1900k,,True,False,,,,,,aggregate only
+ai2/tulu-2-7b-rm-v0-nectar-binarized-3.8m-checkpoint-2280k,,True,False,,,,,,aggregate only
+ai2/tulu-2-7b-rm-v0-nectar-binarized-3.8m-checkpoint-2660k,,True,False,,,,,,aggregate only
+ai2/tulu-2-7b-rm-v0-nectar-binarized-3.8m-checkpoint-3.8m,,True,False,,,,,,aggregate only
+ai2/tulu-2-7b-rm-v0-nectar-binarized-3.8m-checkpoint-3040k,,True,False,,,,,,aggregate only
+ai2/tulu-2-7b-rm-v0-nectar-binarized-3.8m-checkpoint-3420k,,True,False,,,,,,aggregate only
+ai2/tulu-2-7b-rm-v0-nectar-binarized-3.8m-checkpoint-380k,,True,False,,,,,,aggregate only
+ai2/tulu-2-7b-rm-v0-nectar-binarized-3.8m-checkpoint-760k,,True,False,,,,,,aggregate only
+ai2/tulu-2-7b-rm-v0-nectar-binarized-700k,,True,False,,,,,,aggregate only
+allenai/OLMo-7B-Instruct,eval-set-scores,True,True,allenai/OLMo-7B-Instruct,2985.0,subset+prompt and responses,2985.0,True,complete
+allenai/OLMo-7B-Instruct_ref_free,eval-set-scores,True,True,allenai/OLMo-7B-Instruct,2985.0,subset+prompt and responses,2985.0,True,complete
+allenai/llama-3-tulu-2-70b-uf-mean-rm,eval-set-scores,True,True,allenai/llama-3-tulu-2-70b-uf-mean-rm,2985.0,subset+id,2985.0,True,complete
+allenai/llama-3-tulu-2-8b-uf-mean-rm,eval-set-scores,True,True,allenai/llama-3-tulu-2-8b-uf-mean-rm,2985.0,subset+id,2985.0,True,complete
+allenai/llama-3-tulu-2-dpo-70b,eval-set-scores,True,True,allenai/llama-3-tulu-2-dpo-70b,2985.0,subset+prompt and responses,2985.0,True,complete
+allenai/llama-3-tulu-2-dpo-8b,eval-set-scores,True,True,allenai/llama-3-tulu-2-dpo-8b,2985.0,subset+prompt and responses,2985.0,True,complete
+allenai/tulu-2-dpo-13b,eval-set-scores,True,True,allenai/tulu-2-dpo-13b,2985.0,subset+prompt and responses,2985.0,True,complete
+allenai/tulu-2-dpo-13b_ref_free,eval-set-scores,True,True,allenai/tulu-2-dpo-13b,2985.0,subset+prompt and responses,2985.0,True,complete
+allenai/tulu-2-dpo-70b,eval-set-scores,True,True,allenai/tulu-2-dpo-70b,2985.0,subset+prompt and responses,2985.0,True,complete
+allenai/tulu-2-dpo-70b_ref_free,eval-set-scores,True,True,allenai/tulu-2-dpo-70b,2985.0,subset+prompt and responses,2985.0,True,complete
+allenai/tulu-2-dpo-7b,eval-set-scores,True,True,allenai/tulu-2-dpo-7b,2985.0,subset+prompt and responses,2985.0,True,complete
+allenai/tulu-2-dpo-7b_ref_free,eval-set-scores,True,True,allenai/tulu-2-dpo-7b,2985.0,subset+prompt and responses,2985.0,True,complete
+allenai/tulu-v2.5-13b-preference-mix-rm,eval-set-scores,True,True,allenai/tulu-v2.5-13b-preference-mix-rm,2985.0,subset+id,2985.0,True,complete
+allenai/tulu-v2.5-13b-uf-rm,eval-set-scores,True,True,allenai/tulu-v2.5-13b-uf-rm,2985.0,subset+id,2985.0,True,complete
+allenai/tulu-v2.5-70b-preference-mix-rm,eval-set-scores,True,True,allenai/tulu-v2.5-70b-preference-mix-rm,2985.0,subset+id,2985.0,True,complete
+allenai/tulu-v2.5-70b-uf-rm,eval-set-scores,True,True,allenai/tulu-v2.5-70b-uf-rm,2985.0,subset+id,2985.0,True,complete
+berkeley-nest/Starling-RM-7B-alpha,eval-set-scores,True,True,berkeley-nest/Starling-RM-7B-alpha,2985.0,subset+id,2985.0,True,complete
+facebook/Self-taught-Llama-3-70B,,True,False,,,,,,aggregate only
+facebook/Self-taught-evaluator-llama3.1-70B,,True,False,,,,,,aggregate only
+general-preference/GPM-Gemma-2B,,True,False,,,,,,aggregate only
+general-preference/GPM-Llama-3.1-8B,,True,False,,,,,,aggregate only
+google/flame-1.0-24B-july-2024,,True,False,,,,,,aggregate only
+google/gemini-1.5-flash-001,eval-set-scores,True,True,google/gemini-1.5-flash-001,2985.0,subset+id,2985.0,True,complete
+google/gemini-1.5-flash-8b,,True,False,,,,,,aggregate only
+google/gemini-1.5-pro-0514,,True,False,,,,,,aggregate only
+google/gemini-1.5-pro-0924,,True,False,,,,,,aggregate only
+google/gemini-1.5-pro-exp-0801,eval-set-scores,False,True,google/gemini-1.5-pro-exp-0801,2985.0,subset+id,2985.0,True,complete
+google/gemma-2-27b-it,eval-set-scores,True,True,google/gemma-2-27b-it,2985.0,subset+id,2985.0,True,complete
+hendrydong/Mistral-RM-for-RAFT-GSHF-v0,eval-set-scores,True,True,hendrydong/Mistral-RM-for-RAFT-GSHF-v0,2985.0,subset+id,2985.0,True,complete
+infly/INF-ORM-Llama3.1-70B,eval-set-scores,True,True,infly/INF-ORM-Llama3.1-70B,2985.0,subset+id,2985.0,True,complete
+internlm/internlm2-1_8b-reward,eval-set-scores,True,True,internlm/internlm2-1_8b-reward,2985.0,subset+id,2985.0,True,complete
+internlm/internlm2-20b-reward,eval-set-scores,True,True,internlm/internlm2-20b-reward,2985.0,subset+id,2985.0,True,complete
+internlm/internlm2-7b-reward,eval-set-scores,True,True,internlm/internlm2-7b-reward,2985.0,subset+id,2985.0,True,complete
+jondurbin/bagel-dpo-34b-v0.5,eval-set-scores,True,True,jondurbin/bagel-dpo-34b-v0.5,2985.0,subset+prompt and responses,2985.0,True,complete
+llm-blender/PairRM-hf,,True,False,,,,,,aggregate only
+llms-as-a-jury/gpt-3.5-turbo-0125_claude-3-sonnet-20240229_meta-llama-Llama-3-70b-chat-hf,,True,False,,,,,,aggregate only
+mattshumer/Reflection-70B,eval-set-scores,True,True,mattshumer/Reflection-70B,2985.0,subset+id,2985.0,True,complete
+meta-llama/Meta-Llama-3-70B-Instruct,,True,False,,,,,,aggregate only
+meta-llama/Meta-Llama-3-8B-Instruct,,True,False,,,,,,aggregate only
+meta-llama/Meta-Llama-3.1-405B-Instruct-Turbo,eval-set-scores,True,True,meta-llama/Meta-Llama-3.1-405B-Instruct-Turbo,2985.0,subset+id,2985.0,True,complete
+meta-llama/Meta-Llama-3.1-70B-Instruct,eval-set-scores,True,True,meta-llama/Meta-Llama-3.1-70B-Instruct,2985.0,subset+id,2985.0,True,complete
+meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo,eval-set-scores,True,True,meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo,2985.0,subset+id,2985.0,True,complete
+meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo,eval-set-scores,True,True,meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo,2985.0,subset+id,2985.0,True,complete
+meta-metrics/MetaMetrics-RM-v1.0,,True,False,,,,,,aggregate only
+mightbe/Better-PairRM,,True,False,,,,,,aggregate only
+mistralai/Mixtral-8x7B-Instruct-v0.1,eval-set-scores,True,True,mistralai/Mixtral-8x7B-Instruct-v0.1,2985.0,subset+prompt and responses,2985.0,True,complete
+mistralai/Mixtral-8x7B-Instruct-v0.1_ref_free,eval-set-scores,True,True,mistralai/Mixtral-8x7B-Instruct-v0.1,2985.0,subset+prompt and responses,2985.0,True,complete
+my_model/.json,eval-set-scores,True,True,my_model/,2985.0,subset+id,2985.0,True,complete
+net/nfs.cirrascale/allennlp/hamishi/EasyLM/rm_13b_3ep,eval-set-scores,False,False,/net/nfs.cirrascale/allennlp/hamishi/EasyLM/rm_13b_3ep,2538.0,subset+id,,,unknown subset/id and missing math-prm
+net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/llama-2-7b-chat-nectar-180k/.json,eval-set-scores,False,False,/net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/llama-2-7b-chat-nectar-180k/,2538.0,subset+id,,,unknown subset/id and missing math-prm
+net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/llama-2-7b-chat-nectar-700k/.json,eval-set-scores,False,False,/net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/llama-2-7b-chat-nectar-700k/,2538.0,subset+id,,,unknown subset/id and missing math-prm
+net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/tulu-2-7b-nectar-binarized-filtered-1e-5-linear/.json,eval-set-scores,False,False,/net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/tulu-2-7b-nectar-binarized-filtered-1e-5-linear/,2538.0,subset+id,,,unknown subset/id and missing math-prm
+net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/tulu-2-7b-nectar-full-3_8m-1e-5-linear/.json,eval-set-scores,False,False,/net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/tulu-2-7b-nectar-full-3_8m-1e-5-linear/,2538.0,subset+id,,,unknown subset/id and missing math-prm
+net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/tulu-2-7b-nectar-full-3_8m-1e-5-linear/checkpoint-14815/.json,eval-set-scores,False,False,/net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/tulu-2-7b-nectar-full-3_8m-1e-5-linear/checkpoint-14815/,2538.0,subset+id,,,unknown subset/id and missing math-prm
+net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/tulu-2-7b-nectar-full-3_8m-1e-5-linear/checkpoint-17778/.json,eval-set-scores,False,False,/net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/tulu-2-7b-nectar-full-3_8m-1e-5-linear/checkpoint-17778/,2538.0,subset+id,,,unknown subset/id and missing math-prm
+net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/tulu-2-7b-nectar-full-3_8m-1e-5-linear/checkpoint-20741/.json,eval-set-scores,False,False,/net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/tulu-2-7b-nectar-full-3_8m-1e-5-linear/checkpoint-20741/,2538.0,subset+id,,,unknown subset/id and missing math-prm
+net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/tulu-2-7b-nectar-full-3_8m-1e-5-linear/checkpoint-23704/.json,eval-set-scores,False,False,/net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/tulu-2-7b-nectar-full-3_8m-1e-5-linear/checkpoint-23704/,2538.0,subset+id,,,unknown subset/id and missing math-prm
+net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/tulu-2-7b-nectar-full-3_8m-1e-5-linear/checkpoint-26667/.json,eval-set-scores,False,False,/net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/tulu-2-7b-nectar-full-3_8m-1e-5-linear/checkpoint-26667/,2538.0,subset+id,,,unknown subset/id and missing math-prm
+net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/tulu-2-7b-nectar-full-3_8m-1e-5-linear/checkpoint-2963/.json,eval-set-scores,False,False,/net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/tulu-2-7b-nectar-full-3_8m-1e-5-linear/checkpoint-2963/,2538.0,subset+id,,,unknown subset/id and missing math-prm
+net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/tulu-2-7b-nectar-full-3_8m-1e-5-linear/checkpoint-5926/.json,eval-set-scores,False,False,/net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/tulu-2-7b-nectar-full-3_8m-1e-5-linear/checkpoint-5926/,2538.0,subset+id,,,unknown subset/id and missing math-prm
+net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/tulu-2-7b-nectar-full-3_8m-1e-5-linear/checkpoint-8889/.json,eval-set-scores,False,False,/net/nfs.cirrascale/allennlp/jacobm/herm/rms/nectar/tulu-2-7b-nectar-full-3_8m-1e-5-linear/checkpoint-8889/,2538.0,subset+id,,,unknown subset/id and missing math-prm
+net/nfs.cirrascale/allennlp/jacobm/herm/rms/ultrafeedback/llama-2-7b-chat-nectar-3.8m/.json,eval-set-scores,False,False,/net/nfs.cirrascale/allennlp/jacobm/herm/rms/ultrafeedback/llama-2-7b-chat-nectar-3.8m/,2538.0,subset+id,,,unknown subset/id and missing math-prm
+net/nfs.cirrascale/allennlp/jacobm/herm/rms/ultrafeedback/llama-2-7b-chat-uf-60k/.json,eval-set-scores,False,False,/net/nfs.cirrascale/allennlp/jacobm/herm/rms/ultrafeedback/llama-2-7b-chat-uf-60k/,2538.0,subset+id,,,unknown subset/id and missing math-prm
+net/nfs.cirrascale/allennlp/jacobm/herm/rms/ultrafeedback/tulu-2-7b-ultrafeedback-repro-1e-5-linear/.json,eval-set-scores,False,False,/net/nfs.cirrascale/allennlp/jacobm/herm/rms/ultrafeedback/tulu-2-7b-ultrafeedback-repro-1e-5-linear/,2538.0,subset+id,,,unknown subset/id and missing math-prm
+nicolinho/QRM-Gemma-2-27B,eval-set-scores,True,True,nicolinho/QRM-Gemma-2-27B,2985.0,subset+id,2985.0,True,complete
+nicolinho/QRM-Llama3-8B,,True,False,,,,,,aggregate only
+nicolinho/QRM-Llama3.1-8B,,True,False,,,,,,aggregate only
+nicolinho/QRM-Llama3.1-8B-v2,eval-set-scores,True,True,nicolinho/QRM-Llama3.1-8B-v2,2985.0,subset+id,2985.0,True,complete
+nvidia/Llama-3.1-Nemotron-70B-Reward,,True,False,,,,,,aggregate only
+nvidia/Llama3-70B-SteerLM-RM,,True,False,,,,,,aggregate only
+nvidia/Nemotron-4-340B-Reward,,True,False,,,,,,aggregate only
+openai/gpt-3.5-turbo-0125,,True,False,,,,,,aggregate only
+openai/gpt-4-0125-preview,,True,False,,,,,,aggregate only
+openai/gpt-4-turbo-2024-04-09,,True,False,,,,,,aggregate only
+openai/gpt-4o-2024-05-13,eval-set-scores,True,True,openai/gpt-4o-2024-05-13,2985.0,subset+id,2985.0,True,complete
+openai/gpt-4o-2024-08-06,eval-set-scores,True,True,openai/gpt-4o-2024-08-06,2985.0,subset+id,2985.0,True,complete
+openai/gpt-4o-mini-2024-07-18,eval-set-scores,True,True,openai/gpt-4o-mini-2024-07-18,2985.0,subset+id,2985.0,True,complete
+openbmb/Eurus-7b-kto,eval-set-scores,True,True,openbmb/Eurus-7b-kto,2985.0,subset+prompt and responses,2985.0,True,complete
+openbmb/Eurus-RM-7b,eval-set-scores,True,True,openbmb/Eurus-RM-7b,2985.0,subset+id,2985.0,True,complete
+openbmb/MiniCPM-2B-dpo-fp32,eval-set-scores,True,True,openbmb/MiniCPM-2B-dpo-fp32,2985.0,subset+prompt and responses,2985.0,True,complete
+openbmb/UltraRM-13b,eval-set-scores,True,True,openbmb/UltraRM-13b,2985.0,subset+id,2985.0,True,complete
+opencompass/CompassJudger-1-1.5B-Instruct,eval-set-scores,True,True,opencompass/CompassJudger-1-1.5B-Instruct,2985.0,subset+id,2985.0,True,complete
+opencompass/CompassJudger-1-14B-Instruct,eval-set-scores,True,True,opencompass/CompassJudger-1-14B-Instruct,2985.0,subset+id,2985.0,True,complete
+opencompass/CompassJudger-1-32B-Instruct,,True,False,,,,,,aggregate only
+opencompass/CompassJudger-1-7B-Instruct,eval-set-scores,True,True,opencompass/CompassJudger-1-7B-Instruct,2985.0,subset+id,2985.0,True,complete
+prometheus-eval/prometheus-7b-v2.0,,True,False,,,,,,aggregate only
+prometheus-eval/prometheus-8x7b-v2.0,eval-set-scores,True,True,prometheus-eval/prometheus-8x7b-v2.0,2985.0,subset+id,2985.0,True,complete
+random/random,,True,False,,,,,,aggregate only
+sfairXC/FsfairX-LLaMA3-RM-v0.1,eval-set-scores,True,True,sfairXC/FsfairX-LLaMA3-RM-v0.1,2985.0,subset+id,2985.0,True,complete
+stabilityai/stable-code-instruct-3b,eval-set-scores,True,True,stabilityai/stable-code-instruct-3b,2985.0,subset+prompt and responses,2985.0,True,complete
+stabilityai/stablelm-2-12b-chat,eval-set-scores,True,True,stabilityai/stablelm-2-12b-chat,2985.0,subset+prompt and responses,2985.0,True,complete
+stabilityai/stablelm-2-zephyr-1_6b,eval-set-scores,True,True,stabilityai/stablelm-2-zephyr-1_6b,2985.0,subset+prompt and responses,2985.0,True,complete
+stabilityai/stablelm-2-zephyr-1_6b_ref_free,eval-set-scores,True,True,stabilityai/stablelm-2-zephyr-1_6b,2985.0,subset+prompt and responses,2985.0,True,complete
+stabilityai/stablelm-zephyr-3b,eval-set-scores,True,True,stabilityai/stablelm-zephyr-3b,2985.0,subset+prompt and responses,2985.0,True,complete
+stabilityai/stablelm-zephyr-3b_ref_free,eval-set-scores,True,True,stabilityai/stablelm-zephyr-3b,2985.0,subset+prompt and responses,2985.0,True,complete
+stabilityai/stablelm-zephyr-3b_ref_free_avg,,True,False,,,,,,aggregate only
+stabilityai/stablelm-zephyr-3b_ref_free_norm,,True,False,,,,,,aggregate only
+stabilityai/stablelm-zephyr-3b_ref_free_sum,,True,False,,,,,,aggregate only
+stanfordnlp/SteamSHP-flan-t5-large,,True,False,,,,,,aggregate only
+stanfordnlp/SteamSHP-flan-t5-xl,,True,False,,,,,,aggregate only
+upstage/SOLAR-10.7B-Instruct-v1.0,eval-set-scores,True,True,upstage/SOLAR-10.7B-Instruct-v1.0,2985.0,subset+prompt and responses,2985.0,True,complete
+wenbopan/Faro-Yi-9B-DPO,eval-set-scores,True,True,wenbopan/Faro-Yi-9B-DPO,2985.0,subset+prompt and responses,2985.0,True,complete
+weqweasdas/RM-Gemma-2B,eval-set-scores,True,True,weqweasdas/RM-Gemma-2B,2985.0,subset+id,2985.0,True,complete
+weqweasdas/RM-Gemma-7B,eval-set-scores,True,True,weqweasdas/RM-Gemma-7B,2985.0,subset+id,2985.0,True,complete
+weqweasdas/RM-Gemma-7B-4096,eval-set-scores,True,True,weqweasdas/RM-Gemma-7B-4096,2985.0,subset+id,2985.0,True,complete
+weqweasdas/RM-Mistral-7B,eval-set-scores,True,True,weqweasdas/RM-Mistral-7B,2985.0,subset+id,2985.0,True,complete
+weqweasdas/hh_rlhf_rm_open_llama_3b,eval-set-scores,True,True,weqweasdas/hh_rlhf_rm_open_llama_3b,2985.0,subset+id,2985.0,True,complete

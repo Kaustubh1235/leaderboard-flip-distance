@@ -1,0 +1,7 @@
+benchmark,cohort,models,n,at_005,at_010,median,leader
+rb1,common file names,30,45,12,20,0.12488484607940817,infly/INF-ORM-Llama3.1-70B
+rb2,common file names,30,45,2,6,0.4672433035714285,infly/INF-ORM-Llama3.1-70B
+rb2,eligible five domains from items,176,45,6,12,0.3183647100093549,Skywork/Skywork-Reward-V2-Llama-3.1-8B
+rb2,eligible six stored domains,176,45,13,23,0.09157665707113047,Skywork/Skywork-Reward-V2-Llama-3.1-8B
+rb2,all complete five domains from items,188,45,7,15,0.2758307106616319,Skywork/Skywork-Reward-V2-Llama-3.1-8B
+rb2,all complete six stored domains,188,45,24,32,0.047226734186847225,Skywork/Skywork-Reward-V2-Llama-3.1-8B
